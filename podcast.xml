@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/index.html</link>
     <language>ko-kr</language>
     <description>매일 아침 06:00 국내외 방산 뉴스 핵심 요약 음성 브리핑</description>
-    <lastBuildDate>Sat, 28 Nov 2026 06:02:12 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:02:22 +0900</lastBuildDate>
     <itunes:author>MyLLM Defense Briefing</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>11.29(일) 방산소식 브리핑</title>
+      <description>한국 방산기업, K-DEX 2026에서 역대 최대 규모로 무기체계 및 첨단 기술 전시 / 한화에어로스페이스, K9 자주포 미국형 XM1776 개발 및 수출 확대 / KAI, KF-21 전자전기 개발로 글로벌 방산 시장 주목</description>
+      <link>https://ksi850108.github.io/defense-briefing/posts/2026-11-29.html</link>
+      <guid isPermaLink="false">defense-briefing-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/audio/2026-11-29.mp3" length="516816" type="audio/mpeg" />
+      <itunes:duration>01:26</itunes:duration>
+    </item>
     <item>
       <title>11.28(토) 방산소식 브리핑</title>
       <description>한화시스템, NATO 품질인증 획득하며 유럽 수출 경쟁력 강화 / KAI FA-50, 세계 경공격기 순위 2위에 선정 / 현대로템, 방산사업 확대를 위한 특수사업부문 인수</description>
