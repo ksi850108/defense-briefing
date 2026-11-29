@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-11-30",
+    "short_date": "11.30(월)",
+    "rel_path": "posts/2026-11-30.html",
+    "headlines": [
+      "현대위아, K9 자주포 부품 생산 사업부를 현대로템에 양도하며 방산 역량 통합에 나선다.",
+      "KAI, 이집트와 FA-50 수출 계약을 통해 수출 수익 구조에 변화를 주목받고 있다.",
+      "K-DEX 2026이 역대 최대 규모로 개최되며, K방산의 글로벌 협력과 수출 기회 확대에 기대를 모으고 있다."
+    ],
+    "article_count": 20,
+    "event_count": 3,
+    "audio_rel_path": "audio/2026-11-30.mp3",
+    "audio_duration_sec": 117.22,
+    "audio_bytes": 703296,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-11-29",
     "short_date": "11.29(일)",
     "rel_path": "posts/2026-11-29.html",

@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/index.html</link>
     <language>ko-kr</language>
     <description>매일 아침 06:00 국내외 방산 뉴스 핵심 요약 음성 브리핑</description>
-    <lastBuildDate>Sun, 29 Nov 2026 06:02:22 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:02:55 +0900</lastBuildDate>
     <itunes:author>MyLLM Defense Briefing</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>11.30(월) 방산소식 브리핑</title>
+      <description>현대위아, K9 자주포 부품 생산 사업부를 현대로템에 양도하며 방산 역량 통합에 나선다. / KAI, 이집트와 FA-50 수출 계약을 통해 수출 수익 구조에 변화를 주목받고 있다. / K-DEX 2026이 역대 최대 규모로 개최되며, K방산의 글로벌 협력과 수출 기회 확대에 기대를 모으고 있다.</description>
+      <link>https://ksi850108.github.io/defense-briefing/posts/2026-11-30.html</link>
+      <guid isPermaLink="false">defense-briefing-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/audio/2026-11-30.mp3" length="703296" type="audio/mpeg" />
+      <itunes:duration>01:57</itunes:duration>
+    </item>
     <item>
       <title>11.29(일) 방산소식 브리핑</title>
       <description>한국 방산기업, K-DEX 2026에서 역대 최대 규모로 무기체계 및 첨단 기술 전시 / 한화에어로스페이스, K9 자주포 미국형 XM1776 개발 및 수출 확대 / KAI, KF-21 전자전기 개발로 글로벌 방산 시장 주목</description>
