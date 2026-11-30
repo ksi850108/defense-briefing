@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>12.01(화) 방산소식</title>
+  <meta name="description" content="한화에어로스페이스, K9 자주포 탄도수정신관 개발 계약 체결 / K-DEX 2026, 역대 최대 규모로 개최 / 현대로템, K2 전차 주포 생산 확대">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="12.01(화) 방산소식">
+  <meta property="og:description" content="한화에어로스페이스, K9 자주포 탄도수정신관 개발 계약 체결 / K-DEX 2026, 역대 최대 규모로 개최 / 현대로템, K2 전차 주포 생산 확대">
+  <meta property="og:url" content="https://ksi850108.github.io/defense-briefing/posts/2026-12-01.html">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html">🛡️ 방산 뉴스 브리핑</a>
+    <nav class="nav">
+      <a href="../index.html">목록</a>
+      <a href="../breaking.html">실시간 속보</a>
+      <a href="../podcast.xml">🎧 팟캐스트</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="hero">
+    <h1>📰 12.01(화) 방산소식</h1>
+    <div class="meta">기준일 2026-12-01 · 분석 기사 20건 · 향후 1개월 일정 2건 · 생성 2026-12-01 06:02 KST</div>
+  </section>
+  
+  <section class="audio-card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+      <strong>🎧 오늘의 방산 브리핑 듣기</strong>
+      <span class="meta">여성 아나운서 · 02:01</span>
+    </div>
+    <audio id="briefing-audio" controls preload="metadata" src="../audio/2026-12-01.mp3"></audio>
+    <div class="audio-controls">
+      <div class="speed-group">
+        <span class="meta">재생 속도:</span>
+        <button type="button" class="speed-btn active" data-rate="1">1.0x</button>
+        <button type="button" class="speed-btn" data-rate="1.25">1.25x</button>
+        <button type="button" class="speed-btn" data-rate="1.5">1.5x</button>
+      </div>
+      <div>
+        <a href="../audio/2026-12-01.mp3" download>MP3 저장</a> ·
+        <a href="../podcast.xml">🎙️ 팟캐스트 구독</a>
+      </div>
+    </div>
+  </section>
+  <script>
+  (function () {
+    var audio = document.getElementById("briefing-audio");
+    if (!audio) return;
+    var btns = document.querySelectorAll(".speed-btn");
+    btns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var r = parseFloat(btn.getAttribute("data-rate") || "1");
+        audio.playbackRate = r;
+        btns.forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+      });
+    });
+    if ("mediaSession" in navigator) {
+      audio.addEventListener("play", function () {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: "12.01(화) 방산소식",
+          artist: "방산 뉴스 일간 브리핑",
+          album: "Defense News Audio"
+        });
+        navigator.mediaSession.setActionHandler("play", function () { audio.play(); });
+        navigator.mediaSession.setActionHandler("pause", function () { audio.pause(); });
+        navigator.mediaSession.setActionHandler("seekbackward", function () { audio.currentTime = Math.max(0, audio.currentTime - 15); });
+        navigator.mediaSession.setActionHandler("seekforward", function () { audio.currentTime = Math.min(audio.duration || 9999, audio.currentTime + 15); });
+      });
+    }
+  })();
+  </script>
+
+  <section class="card headline-box">
+    <h2>📌 오늘의 핵심 헤드라인 3줄 요약</h2>
+    <ol class="headline-list">
+      <li>한화에어로스페이스, K9 자주포 탄도수정신관 개발 계약 체결</li>
+<li>K-DEX 2026, 역대 최대 규모로 개최</li>
+<li>현대로템, K2 전차 주포 생산 확대</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>🧭 분야별 주요 동향</h2>
+    <h3>정책·획득</h3>
+      <div class="issue">
+        <div class="issue-title">방위사업청, 한화에어로스페이스와 탄도수정신관 개발 계약 체결</div>
+        <p class="issue-summary">방위사업청은 한화에어로스페이스와 1700억 원 규모의 탄도수정신관 체계개발사업 계약을 체결했다. 이는 2032년까지 K9 자주포에 탑재할 155㎜ 포탄용 탄도수정신관 개발을 목표로 한다.</p>
+        <ul class="sources"><li><span class="badge">글로벌이코노믹</span><a href="https://www.g-enews.com/article/Global-Biz/2026/12/20261201032102935620990b2dc5_1" target="_blank" rel="noopener noreferrer">한화에어로스페이스, 1700억 원 K9 정밀신관 계약 체결…방산 수출 경쟁력 강화 기대</a></li>
+<li><span class="badge">허프포스트코리아</span><a href="https://www.huffingtonpost.kr/article/262499" target="_blank" rel="noopener noreferrer">한화에어로스페이스 &#x27;K9 자주포&#x27; 장거리 포탄 정확도 6배 높인다 : 정부 주도 &#x27;지능형 신관&#x27; 탄도수정신관 체계개발사업 착수</a></li>
+<li><span class="badge">디일렉</span><a href="https://www.thelec.kr/news/articleView.html?idxno=66043" target="_blank" rel="noopener noreferrer">방사청, 한화에어로와 탄도수정신관 개발 계약 체결 &lt; 방산‧에너지</a></li>
+<li><span class="badge">데일리방산</span><a href="https://dailydefense.co.kr/news/articleView.html?idxno=3176" target="_blank" rel="noopener noreferrer">미군은 13년 전 쏜 &#x27;GPS 신관&#x27;…K9용 국산은 2032년에야 &lt; 국내방산</a></li></ul>
+      </div><h3>수출·계약</h3>
+      <div class="issue">
+        <div class="issue-title">한화에어로스페이스, K9 자주포 수출 경쟁력 강화</div>
+        <p class="issue-summary">한화에어로스페이스는 K9 자주포에 탑재할 탄도수정신관 개발을 통해 K-방산 수출 경쟁력을 강화할 것으로 기대된다. 이는 기존 포탄보다 명중률을 6배 이상 높일 수 있는 기술이다.</p>
+        <ul class="sources"><li><span class="badge">글로벌이코노믹</span><a href="https://www.g-enews.com/article/Global-Biz/2026/12/20261201032102935620990b2dc5_1" target="_blank" rel="noopener noreferrer">한화에어로스페이스, 1700억 원 K9 정밀신관 계약 체결…방산 수출 경쟁력 강화 기대</a></li>
+<li><span class="badge">허프포스트코리아</span><a href="https://www.huffingtonpost.kr/article/262499" target="_blank" rel="noopener noreferrer">한화에어로스페이스 &#x27;K9 자주포&#x27; 장거리 포탄 정확도 6배 높인다 : 정부 주도 &#x27;지능형 신관&#x27; 탄도수정신관 체계개발사업 착수</a></li>
+<li><span class="badge">디일렉</span><a href="https://www.thelec.kr/news/articleView.html?idxno=66043" target="_blank" rel="noopener noreferrer">방사청, 한화에어로와 탄도수정신관 개발 계약 체결 &lt; 방산‧에너지</a></li>
+<li><span class="badge">데일리방산</span><a href="https://dailydefense.co.kr/news/articleView.html?idxno=3176" target="_blank" rel="noopener noreferrer">미군은 13년 전 쏜 &#x27;GPS 신관&#x27;…K9용 국산은 2032년에야 &lt; 국내방산</a></li></ul>
+      </div>
+      <div class="issue">
+        <div class="issue-title">현대로템, K2 전차 주포 생산 확대</div>
+        <p class="issue-summary">현대로템은 K2 전차 주포 생산을 직접 진행하게 되며, 이는 전차 원가와 납기를 관리하고 해외 수주전에서 구매국에 제안할 현지 생산 품목도 늘리는 효과를 기대한다.</p>
+        <ul class="sources"><li><span class="badge">데일리안</span><a href="https://www.dailian.co.kr/news/view/1721419/K2-%EC%A3%BC%ED%8F%AC-%ED%92%88%EB%8A%94-%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%EC%9B%90%EA%B0%80-%EB%82%AE%EC%B6%94%EA%B3%A0-2026" target="_blank" rel="noopener noreferrer">K2 주포 품는 현대로템…원가 낮추고 해외 수주전 선택지 넓힐까</a></li></ul>
+      </div><h3>연구개발·신기술</h3>
+      <div class="issue">
+        <div class="issue-title">탄도수정신관, 유도·제어·항법 알고리즘 국산화 추진</div>
+        <p class="issue-summary">탄도수정신관 개발 사업은 유도·제어·항법 알고리즘을 자체 기술로 확보하는 데 중점을 두고 있으며, 핵심 소프트웨어와 주요 부품을 국내에서 개발하고 생산할 계획이다.</p>
+        <ul class="sources"><li><span class="badge">글로벌이코노믹</span><a href="https://www.g-enews.com/article/Global-Biz/2026/12/20261201032102935620990b2dc5_1" target="_blank" rel="noopener noreferrer">한화에어로스페이스, 1700억 원 K9 정밀신관 계약 체결…방산 수출 경쟁력 강화 기대</a></li>
+<li><span class="badge">디일렉</span><a href="https://www.thelec.kr/news/articleView.html?idxno=66043" target="_blank" rel="noopener noreferrer">방사청, 한화에어로와 탄도수정신관 개발 계약 체결 &lt; 방산‧에너지</a></li>
+<li><span class="badge">데일리방산</span><a href="https://dailydefense.co.kr/news/articleView.html?idxno=3176" target="_blank" rel="noopener noreferrer">미군은 13년 전 쏜 &#x27;GPS 신관&#x27;…K9용 국산은 2032년에야 &lt; 국내방산</a></li></ul>
+      </div>
+      <div class="issue">
+        <div class="issue-title">KAI, 차세대 민항기 기술개발 및 고부가가치 항공부품 국산화 추진</div>
+        <p class="issue-summary">KAI는 2027년부터 2031년까지 차세대 민항기 기술개발과 고부가가치 항공부품 국산화에 1조5000억원을 투자한다. 이는 군용기 수출 성장 기반을 확대하고 민간 항공기 시장으로의 진출을 목표로 한다.</p>
+        <ul class="sources"><li><span class="badge">매일경제</span><a href="https://www.mk.co.kr/news/business/12221800" target="_blank" rel="noopener noreferrer">군용기 수출 넘어 민항기로…1.5조원 투자 승부수 띄운 KAI, 전망은</a></li></ul>
+      </div><h3>기업·산업 동향</h3>
+      <div class="issue">
+        <div class="issue-title">한국항공우주, KF-21·LAH·FA-50 동시 양산 확대</div>
+        <p class="issue-summary">한국항공우주(KAI)는 KF-21, LAH, FA-50 등 주요 기종의 동시 양산 확대를 통해 2027년 매출액 6조 2153억원, 영업이익 3860억원을 기록할 것으로 전망된다.</p>
+        <ul class="sources"><li><span class="badge">알파경제</span><a href="https://alphabiz.co.kr/news/articleView.html?idxno=200748" target="_blank" rel="noopener noreferrer">한국항공우주, 내년 KF-21·LAH·FA-50 동시 양산 확대 &lt; 인더스트리</a></li></ul>
+      </div>
+      <div class="issue">
+        <div class="issue-title">현대로템, 무주 항공우주 생산기지 조성 사업 추진</div>
+        <p class="issue-summary">현대로템은 무주군 적상면 일원에 항공우주 종합 생산기지를 조성하며, 2034년까지 약 3000억원을 투자할 계획이다. 이는 산지 규제 완화로 인해 추진이 가속화되고 있다.</p>
+        <ul class="sources"><li><span class="badge">인사이트</span><a href="https://www.insight.co.kr/news/584175" target="_blank" rel="noopener noreferrer">K2 전차 넘어 우주로... 현대로템, 산지 규제 완화에 무주 3000억원 투자 탄력</a></li></ul>
+      </div>
+  </section>
+
+  <section class="card">
+    <h2>📅 향후 1개월 주요 방산 일정</h2>
+    
+      <div class="event-item">
+        <div><span class="badge">2026년 12월 8~11일</span><strong>K-DEX 2026</strong></div>
+        <div class="meta">장소: 경기 고양시 킨텍스 제2전시장 · 주최: 한국방위산업진흥회, 육군협회, 한국방위산업MICE협회</div>
+        <p class="issue-summary">역대 최대 규모의 지상군 방산전시회로, 568개 방산기업이 참여한다. (<a href="https://yna.co.kr/view/AKR20261120107900504" target="_blank" rel="noopener noreferrer">연합뉴스</a>)</p>
+        <div><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=K-DEX%202026&amp;dates=20261208/20261209&amp;location=%EA%B2%BD%EA%B8%B0%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%ED%82%A8%ED%85%8D%EC%8A%A4%20%EC%A0%9C2%EC%A0%84%EC%8B%9C%EC%9E%A5&amp;details=%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%20%EA%B7%9C%EB%AA%A8%EC%9D%98%20%EC%A7%80%EC%83%81%EA%B5%B0%20%EB%B0%A9%EC%82%B0%EC%A0%84%EC%8B%9C%ED%9A%8C%EB%A1%9C%2C%20568%EA%B0%9C%20%EB%B0%A9%EC%82%B0%EA%B8%B0%EC%97%85%EC%9D%B4%20%EC%B0%B8%EC%97%AC%ED%95%9C%EB%8B%A4." target="_blank" rel="noopener noreferrer">📅 구글 캘린더에 추가</a></div>
+      </div>
+      <div class="event-item">
+        <div><span class="badge">2026년 12월 1일</span><strong>2026 제5차 글로벌 디지털 포럼</strong></div>
+        <div class="meta">장소: 서울 대한상공회의소 소회의실 · 주최: 정보세계정치학회, 서울대학교 국제문제연구소 미래전연구센터</div>
+        <p class="issue-summary">AI 시대의 미래 방산과 대기업·스타트업 생태계에 대한 논의가 진행된다. (<a href="https://nkeconomy.com/news/articleView.html?idxno=17951" target="_blank" rel="noopener noreferrer">NK경제</a>)</p>
+        <div><a class="cal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=2026%20%EC%A0%9C5%EC%B0%A8%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%94%94%EC%A7%80%ED%84%B8%20%ED%8F%AC%EB%9F%BC&amp;dates=20261201/20261202&amp;location=%EC%84%9C%EC%9A%B8%20%EB%8C%80%ED%95%9C%EC%83%81%EA%B3%B5%ED%9A%8C%EC%9D%98%EC%86%8C%20%EC%86%8C%ED%9A%8C%EC%9D%98%EC%8B%A4&amp;details=AI%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EB%AF%B8%EB%9E%98%20%EB%B0%A9%EC%82%B0%EA%B3%BC%20%EB%8C%80%EA%B8%B0%EC%97%85%C2%B7%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85%20%EC%83%9D%ED%83%9C%EA%B3%84%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%85%BC%EC%9D%98%EA%B0%80%20%EC%A7%84%ED%96%89%EB%90%9C%EB%8B%A4." target="_blank" rel="noopener noreferrer">📅 구글 캘린더에 추가</a></div>
+      </div>
+  </section>
+
+  <section class="card">
+    <details>
+      <summary>📚 수집 원문 전체 목록 (20건 펼쳐보기)</summary>
+      <ol class="raw-list">
+        <li><span class="badge">글로벌이코노믹</span><a href="https://www.g-enews.com/article/Global-Biz/2026/12/20261201032102935620990b2dc5_1" target="_blank" rel="noopener noreferrer">한화에어로스페이스, 1700억 원 K9 정밀신관 계약 체결…방산 수출 경쟁력 강화 기대</a> <span class="meta">(3시간 전)</span></li>
+<li><span class="badge">허프포스트코리아</span><a href="https://www.huffingtonpost.kr/article/262499" target="_blank" rel="noopener noreferrer">한화에어로스페이스 &#x27;K9 자주포&#x27; 장거리 포탄 정확도 6배 높인다 : 정부 주도 &#x27;지능형 신관&#x27; 탄도수정신관 체계개발사업 착수</a> <span class="meta">(19시간 전)</span></li>
+<li><span class="badge">ggnews1.co.kr</span><a href="https://www.ggnews1.co.kr/news/article.html?no=687831" target="_blank" rel="noopener noreferrer">[경기뉴스원/경기뉴스1] 방위사업청, 잠수함용 예인정-Ⅱ 선도함 해군 인도</a> <span class="meta">(16시간 전)</span></li>
+<li><span class="badge">비즈니스포스트</span><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5idUdMdW1Da21icVBJdTNkejVhdWFCZ2lnR3Q3dDN4SkpkaWp3N3dGaGtZU09rVWtjQ0RrcVVQVzZHMW5vbVFMbWVLcDE2dEpCM2ZUQVdxVnlKNkR5THFIY1FwQXl2bVczenlTNDZxWVpKOVk?oc=5" target="_blank" rel="noopener noreferrer">한화에어로 방사청과 K9 자주포 탄도수정신관 체계 개발 계약, 2032년까지 정확도 6배 향상</a> <span class="meta">(13시간 전)</span></li>
+<li><span class="badge">쿠키뉴스</span><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCNUplMlp0X0huN3BzM3lvSGd1S2xPSU1MQjFKTERBaGNsNEtLLXlGdHJZc1NBZDhzQ1E5eUlZWl9xRFU2SkRCVDMyRW5fYkxRSzRtNGFQMnVnQ0NMRzJMVFdJWQ?oc=5" target="_blank" rel="noopener noreferrer">잠수함 예인정-Ⅱ 해군 인도…함정 획득체계 혁신·K-방산 수출 경쟁력 강화</a> <span class="meta">(18시간 전)</span></li>
+<li><span class="badge">매일일보</span><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hbFpkbUplaHVGQXpuODRlZlpWRVYtdk1yLTJJNEtUczJJUEdRNWpHRmFsbnBYUTdJcEUtWExpWkxVN2xlVkQtU0dSOXBwM2dYMGNSMmxWMDJQYnFSXzRFYklibmo?oc=5" target="_blank" rel="noopener noreferrer">방사청, 한화에어로스페이스와 K9 장거리 포탄 핵심기술 국산화 추진</a> <span class="meta">(19시간 전)</span></li>
+<li><span class="badge">알파경제</span><a href="https://alphabiz.co.kr/news/articleView.html?idxno=200748" target="_blank" rel="noopener noreferrer">한국항공우주, 내년 KF-21·LAH·FA-50 동시 양산 확대 &lt; 인더스트리</a> <span class="meta">(19시간 전)</span></li>
+<li><span class="badge">디일렉</span><a href="https://www.thelec.kr/news/articleView.html?idxno=66043" target="_blank" rel="noopener noreferrer">방사청, 한화에어로와 탄도수정신관 개발 계약 체결 &lt; 방산‧에너지</a> <span class="meta">(18시간 전)</span></li>
+<li><span class="badge">조선일보</span><a href="https://chosun.com/economy/industry-company/2026/12/01/GIZDGYZYHFSDCY3CGZRWCNRVMI" target="_blank" rel="noopener noreferrer">美방산기업 쉴드 “한국 기업과 자율비행·무인기 협력 확대할 것”</a> <span class="meta">(46분 전)</span></li>
+<li><span class="badge">인사이트</span><a href="https://www.insight.co.kr/news/584175" target="_blank" rel="noopener noreferrer">K2 전차 넘어 우주로... 현대로템, 산지 규제 완화에 무주 3000억원 투자 탄력</a> <span class="meta">(14시간 전)</span></li>
+<li><span class="badge">데일리방산</span><a href="https://dailydefense.co.kr/news/articleView.html?idxno=3176" target="_blank" rel="noopener noreferrer">미군은 13년 전 쏜 &#x27;GPS 신관&#x27;…K9용 국산은 2032년에야 &lt; 국내방산</a> <span class="meta">(10시간 전)</span></li>
+<li><span class="badge">데일리안</span><a href="https://www.dailian.co.kr/news/view/1721419/K2-%EC%A3%BC%ED%8F%AC-%ED%92%88%EB%8A%94-%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%EC%9B%90%EA%B0%80-%EB%82%AE%EC%B6%94%EA%B3%A0-2026" target="_blank" rel="noopener noreferrer">K2 주포 품는 현대로템…원가 낮추고 해외 수주전 선택지 넓힐까</a> <span class="meta">(14시간 전)</span></li>
+<li><span class="badge">SR타임스</span><a href="https://srtimes.kr/news/articleView.html?idxno=219028" target="_blank" rel="noopener noreferrer">한화오션, 이익 97%가 상선…특수선 손실 언제 메우나 &lt; 산업일반 &lt; 산업</a> <span class="meta">(14시간 전)</span></li>
+<li><span class="badge">Defense News</span><a href="https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes/" target="_blank" rel="noopener noreferrer">Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes</a> <span class="meta">(4시간 전)</span></li>
+<li><span class="badge">중앙일보</span><a href="https://www.joongang.co.kr/article/25483260" target="_blank" rel="noopener noreferrer">팔란티어·안두릴 이어 ‘쉴드’도…K방산 러브콜 보내는 美방산테크</a> <span class="meta">(13시간 전)</span></li>
+<li><span class="badge">매일경제</span><a href="https://www.mk.co.kr/news/business/12221800" target="_blank" rel="noopener noreferrer">군용기 수출 넘어 민항기로…1.5조원 투자 승부수 띄운 KAI, 전망은</a> <span class="meta">(14시간 전)</span></li>
+<li><span class="badge">Breaking Defense</span><a href="https://breakingdefense.com/2026/11/italy-assessing-the-m-346f-light-fighter-for-drone-warfare/" target="_blank" rel="noopener noreferrer">Italy assessing the M-346F light fighter for drone warfare</a> <span class="meta">(2시간 전)</span></li>
+<li><span class="badge">파이낸셜뉴스</span><a href="https://www.fnnews.com/news/202611300915449937" target="_blank" rel="noopener noreferrer">해양과학, 작전 현장에 접목…KIOST, 해군 대상 &#x27;단기 전문교육과정&#x27;</a> <span class="meta">(20시간 전)</span></li>
+<li><span class="badge">Envanter Medya</span><a href="https://envantermedya.com/en/en-us-defence-products-list" target="_blank" rel="noopener noreferrer">US defence products list: weapons, makers and status</a> <span class="meta">(9 hours ago)</span></li>
+<li><span class="badge">디펜스투데이</span><a href="https://www.defensetoday.kr/news/articleView.html?idxno=11200" target="_blank" rel="noopener noreferrer">[현장취재] 쉴드, 기자간담회에서 국내 사업 방향 밝혀</a> <span class="meta">(12시간 전)</span></li>
+      </ol>
+    </details>
+  </section>
+
+  <div class="pager">
+    <a href="2026-11-30.html">← 이전 (11.30(월))</a>
+    <span></span>
+  </div>
+
+  <footer>요약 전용 방산 뉴스 큐레이션 · 원문 저작권은 각 언론사에 있습니다.</footer>
+</main>
+</body>
+</html>
