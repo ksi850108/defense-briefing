@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-01",
+    "short_date": "12.01(Tue)",
+    "rel_path": "en/posts/2026-12-01.html",
+    "headlines": [
+      "Korea's K9 Guided Fuze Development Begins",
+      "K-DEX 2026 Set for Record-Sized Ground Defense Exhibition",
+      "Ukraine Adapts Defense Procurement Standards"
+    ],
+    "article_count": 20,
+    "event_count": 1,
+    "audio_rel_path": "en/audio/2026-12-01.mp3",
+    "audio_duration_sec": 137.36,
+    "audio_bytes": 1099436,
+    "audio_engine": "qwen3_tts"
+  }
+]

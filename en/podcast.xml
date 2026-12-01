@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Global Defense Daily Briefing (Audio)</title>
+    <link>https://ksi850108.github.io/defense-briefing/en/index.html</link>
+    <language>en-us</language>
+    <description>Daily 06:00 KST global and South Korean defense briefing audio podcast</description>
+    <lastBuildDate>Tue, 01 Dec 2026 20:53:04 +0900</lastBuildDate>
+    <itunes:author>MyLLM Global Defense Briefing</itunes:author>
+    <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.01(Tue) Global Defense Brief</title>
+      <description>Korea&#x27;s K9 Guided Fuze Development Begins / K-DEX 2026 Set for Record-Sized Ground Defense Exhibition / Ukraine Adapts Defense Procurement Standards</description>
+      <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-01.html</link>
+      <guid isPermaLink="false">defense-briefing-en-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:05:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/en/audio/2026-12-01.mp3" length="1099436" type="audio/mpeg" />
+      <itunes:duration>02:17</itunes:duration>
+    </item>
+  </channel>
+</rss>
