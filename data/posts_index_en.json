@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-02",
+    "short_date": "12.02(Wed)",
+    "rel_path": "en/posts/2026-12-02.html",
+    "headlines": [
+      "NATO expects intensified Russian attacks on Ukraine",
+      "BAE Systems secures $6B NATO vehicle deal",
+      "Hanwha Aerospace expands K9 export support"
+    ],
+    "article_count": 20,
+    "event_count": 1,
+    "audio_rel_path": "en/audio/2026-12-02.mp3",
+    "audio_duration_sec": 133.37,
+    "audio_bytes": 800208,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-01",
     "short_date": "12.01(Tue)",
     "rel_path": "en/posts/2026-12-01.html",
