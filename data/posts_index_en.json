@@ -11,8 +11,8 @@
     "article_count": 20,
     "event_count": 1,
     "audio_rel_path": "en/audio/2026-12-01.mp3",
-    "audio_duration_sec": 169.16,
-    "audio_bytes": 1353836,
-    "audio_engine": "qwen3_tts"
+    "audio_duration_sec": 142.73,
+    "audio_bytes": 856368,
+    "audio_engine": "edge_tts"
   }
 ]
