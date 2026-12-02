@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-03",
+    "short_date": "12.03(Thu)",
+    "rel_path": "en/posts/2026-12-03.html",
+    "headlines": [
+      "Hanwha Aerospace Forecasts 20.8% Increase in Land Defense Sales by 2027",
+      "Hanwha Ocean to Showcase Export Submarine and Frigate at Chile's ExpoNaval 2026",
+      "UAE Operating Multi-Layer Air Defense System Including Chunmoo Missiles"
+    ],
+    "article_count": 20,
+    "event_count": 3,
+    "audio_rel_path": "en/audio/2026-12-03.mp3",
+    "audio_duration_sec": 125.33,
+    "audio_bytes": 751968,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-02",
     "short_date": "12.02(Wed)",
     "rel_path": "en/posts/2026-12-02.html",
