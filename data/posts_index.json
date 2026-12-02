@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-03",
+    "short_date": "12.03(목)",
+    "rel_path": "posts/2026-12-03.html",
+    "headlines": [
+      "한화에어로스페이스, 2027년 지상방산 매출 20.8% 증가 전망",
+      "한화오션, 칠레 엑스포나발 2026에서 수출용 잠수함·호위함 공개",
+      "UAE, 천궁-II 미사일을 포함한 다층 방공망 운영 중"
+    ],
+    "article_count": 20,
+    "event_count": 3,
+    "audio_rel_path": "audio/2026-12-03.mp3",
+    "audio_duration_sec": 108.47,
+    "audio_bytes": 868268,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-02",
     "short_date": "12.02(수)",
     "rel_path": "posts/2026-12-02.html",
