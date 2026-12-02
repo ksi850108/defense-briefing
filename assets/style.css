@@ -155,4 +155,36 @@ details summary { cursor: pointer; font-weight: 600; }
   color: #ffffff;
   border-color: var(--accent);
 }
+.script-box {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.script-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.script-body {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+.script-body p { margin: 0 0 10px; }
+.script-body p:last-child { margin-bottom: 0; }
+.copy-btn {
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--card);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
 footer { text-align: center; color: var(--muted); font-size: 0.8rem; margin-top: 28px; }

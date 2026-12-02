@@ -4,15 +4,15 @@
     "short_date": "12.02(수)",
     "rel_path": "posts/2026-12-02.html",
     "headlines": [
-      "한화에어로스페이스, K9 자주포 탄도수정신관 개발로 명중률 6배 향상 기대",
-      "한화에어로스페이스, 브라질 방산업체와 협력 MOU 체결해 해외 시장 확대",
-      "국방반도체법 시행령 제정, 국방용 반도체 연구개발 및 인증체계 구축"
+      "한화에어로스페이스, 2027년 지상방산 매출 20.8% 증가 전망",
+      "UAE, 천궁-II 지대공미사일을 포함한 통합 방공망 운영 중",
+      "NATO, 우크라이나 방산 구매 기준을 서방 표준으로 전환 중"
     ],
     "article_count": 20,
-    "event_count": 1,
+    "event_count": 3,
     "audio_rel_path": "audio/2026-12-02.mp3",
-    "audio_duration_sec": 133.38,
-    "audio_bytes": 1067564,
+    "audio_duration_sec": 117.3,
+    "audio_bytes": 938924,
     "audio_engine": "qwen3_tts"
   },
   {
