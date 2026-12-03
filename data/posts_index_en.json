@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-04",
+    "short_date": "12.04(Fri)",
+    "rel_path": "en/posts/2026-12-04.html",
+    "headlines": [
+      "Hanwha Aerospace Forecasts 20.8% Increase in Ground Defense Sales by 2027",
+      "Korean FA-50 Light Attack Aircraft Ranks 2nd Among Top 10 Global Light Attack Aircraft in 2026",
+      "K-DEX 2026 to Be Held at Record Scale with 568 Defense Companies Participating"
+    ],
+    "article_count": 20,
+    "event_count": 3,
+    "audio_rel_path": "en/audio/2026-12-04.mp3",
+    "audio_duration_sec": 89.4,
+    "audio_bytes": 536400,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-03",
     "short_date": "12.03(Thu)",
     "rel_path": "en/posts/2026-12-03.html",
