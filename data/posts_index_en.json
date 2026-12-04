@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-05",
+    "short_date": "12.05(Sat)",
+    "rel_path": "en/posts/2026-12-05.html",
+    "headlines": [
+      "Poland Deploys South Korean K2 Main Battle Tanks and K9 Howitzers Near Kaliningrad, Announces Immediate Military Intervention Without NATO Support",
+      "Hanwha Ocean Proposes Submarine and Frigate Integrated Package to Chile Navy, Suggests Local Construction and Technology Transfer Cooperation",
+      "Hanwha Aerospace Signs Agreement with Norway's Nammo to Upgrade Artillery Test Infrastructure, Expanding Technical Cooperation After K9 and Chunmoo Exports"
+    ],
+    "article_count": 20,
+    "event_count": 1,
+    "audio_rel_path": "en/audio/2026-12-05.mp3",
+    "audio_duration_sec": 118.3,
+    "audio_bytes": 709776,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-04",
     "short_date": "12.04(Fri)",
     "rel_path": "en/posts/2026-12-04.html",
