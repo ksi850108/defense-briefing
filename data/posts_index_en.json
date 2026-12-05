@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-06",
+    "short_date": "12.06(Sun)",
+    "rel_path": "en/posts/2026-12-06.html",
+    "headlines": [
+      "Poland Strengthens Border with Russia by Deploying Additional K2 Tanks and K9 Howitzers",
+      "Hanwha Aerospace Achieves 90% Completion Rate in Local Production of K9 Howitzers in Romania",
+      "South Korea and the U.S. Discuss Concrete Outcomes to Expand Defense Cooperation"
+    ],
+    "article_count": 20,
+    "event_count": 2,
+    "audio_rel_path": "en/audio/2026-12-06.mp3",
+    "audio_duration_sec": 114.82,
+    "audio_bytes": 688896,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-05",
     "short_date": "12.05(Sat)",
     "rel_path": "en/posts/2026-12-05.html",
