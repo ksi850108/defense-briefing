@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-06",
+    "short_date": "12.06(일)",
+    "rel_path": "posts/2026-12-06.html",
+    "headlines": [
+      "폴란드, K2 전차와 K9 자주포 추가 배치로 러시아와의 경계 강화",
+      "한화에어로스페이스, 루마니아에 K9 자주포 현지 생산 공정률 90% 달성",
+      "한국과 미국, 방산협력 확대를 위한 실질적 성과 창출 논의"
+    ],
+    "article_count": 20,
+    "event_count": 2,
+    "audio_rel_path": "audio/2026-12-06.mp3",
+    "audio_duration_sec": 96.96,
+    "audio_bytes": 776300,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-05",
     "short_date": "12.05(토)",
     "rel_path": "posts/2026-12-05.html",
