@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>한국어 TTS 음성 비교 샘플 | 방산 뉴스 브리핑</title>
+  <meta name="description" content="동일 방산 브리핑 대본으로 생성한 한국어 아나운서 TTS 3종 비교 페이지">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="한국어 TTS 음성 비교 샘플 | 방산 뉴스 브리핑">
+  <meta property="og:description" content="동일 방산 브리핑 대본으로 생성한 한국어 아나운서 TTS 3종 비교 페이지">
+  <meta property="og:url" content="https://ksi850108.github.io/defense-briefing/samples/tts-compare.html">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html">🛡️ 방산 뉴스 브리핑</a>
+    <nav class="nav">
+      <a href="../index.html">목록</a>
+      <a href="../breaking.html">실시간 속보</a>
+      <a href="../podcast.xml">🎧 팟캐스트</a>
+      <a href="../en/index.html">🌐 English</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="hero">
+    <h1>🎙️ 한국어 TTS 음성 3종 청취 비교</h1>
+    <div class="meta">동일 대본(12.06 방산 브리핑 앞 3개 문단)으로 생성한 비교 샘플입니다. 현재 운영 기본값은 아직 변경되지 않았으며, 청취 후 선호하시는 음성을 선택해 주세요.</div>
+  </section>
+
+  <section class="card" style="margin-top:16px;">
+    <h2>1) Edge-TTS · ko-KR-SunHiNeural (1.20x)</h2>
+    <div class="meta">Microsoft Edge Neural 한국어 여성 아나운서 · 청크 분할 없는 단일 호흡 발화 · <code>rate=+20%</code></div>
+    <audio controls preload="metadata" style="width:100%;margin-top:10px;" src="sample_edge_sunhi_120.mp3"></audio>
+  </section>
+
+  <section class="card" style="margin-top:16px;">
+    <h2>2) Edge-TTS · ko-KR-SunHiNeural (1.25x)</h2>
+    <div class="meta">Microsoft Edge Neural 한국어 여성 아나운서 · 기존 기본 배속과 동일한 1.25배속 · <code>rate=+25%</code></div>
+    <audio controls preload="metadata" style="width:100%;margin-top:10px;" src="sample_edge_sunhi_125.mp3"></audio>
+  </section>
+
+  <section class="card" style="margin-top:16px;">
+    <h2>3) Qwen3-TTS · Sohee 안정화 튜닝 (1.25x)</h2>
+    <div class="meta">로컬 GPU(RTX 5070 Ti) · 고정 시드(<code>--seed 42</code>) · 긴 청크(<code>--chunk-chars 360</code>) · 보수적 샘플링(<code>temp=0.35, top_p=0.80</code>)</div>
+    <audio controls preload="metadata" style="width:100%;margin-top:10px;" src="sample_qwen_tuned_125.mp3"></audio>
+  </section>
+
+  <section class="card" style="margin-top:16px;">
+    <h2>📝 비교에 사용된 동일 대본</h2>
+    <pre style="white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:0.95rem;line-height:1.7;">안녕하세요. 12월 6일 일요일 아침 방산 뉴스 브리핑입니다. 오늘 주요 헤드라인은 폴란드가 K2 전차와 K9 자주포를 추가 배치하며 러시아와의 경계를 강화했고, 한화에어로스페이스가 루마니아에 K9 자주포 현지 생산 공정률 90%를 달성했으며, 한국과 미국이 방산협력 확대를 위한 실질적 성과 창출을 논의했습니다.
+
+폴란드는 러시아와의 경계를 강화하기 위해 K2 전차와 K9 자주포를 칼리닌그라드 접경 부대에 추가 배치했습니다. 이는 러시아의 제한적 도발에 대응하기 위한 방어 전략입니다.
+
+한화에어로스페이스는 루마니아에 K9 자주포와 K10 탄약운반장갑차의 유럽 현지 생산을 위해 공정률 90% 달성한 신공장 건설을 추진 중입니다.</pre>
+  </section>
+
+  <p class="footer-note"><a href="../index.html">← 방산 뉴스 브리핑 목록으로 돌아가기</a></p>
+</main>
+</body>
+</html>
