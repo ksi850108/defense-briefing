@@ -4,15 +4,15 @@
     "short_date": "12.06(일)",
     "rel_path": "posts/2026-12-06.html",
     "headlines": [
-      "폴란드, K2 전차와 K9 자주포 추가 배치로 러시아와의 경계 강화",
-      "한화에어로스페이스, 루마니아에 K9 자주포 현지 생산 공정률 90% 달성",
-      "한국과 미국, 방산협력 확대를 위한 실질적 성과 창출 논의"
+      "K-방산 수주 급감으로 시총 100조원 감소",
+      "중국, 우주에서 지상 미사일 요격 시험 성공 시도",
+      "K-DEX 2026, 역대 최대 규모로 45개국 대표단 참석"
     ],
-    "article_count": 20,
-    "event_count": 2,
+    "article_count": 36,
+    "event_count": 5,
     "audio_rel_path": "audio/2026-12-06.mp3",
-    "audio_duration_sec": 96.96,
-    "audio_bytes": 776300,
+    "audio_duration_sec": 129.74,
+    "audio_bytes": 1038572,
     "audio_engine": "qwen3_tts"
   },
   {
