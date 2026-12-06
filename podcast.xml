@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/index.html</link>
     <language>ko-kr</language>
     <description>매일 아침 06:00 국내외 방산 뉴스 핵심 요약 음성 브리핑</description>
-    <lastBuildDate>Sun, 06 Dec 2026 17:29:50 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:05:28 +0900</lastBuildDate>
     <itunes:author>MyLLM Defense Briefing</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.07(월) 방산소식 브리핑</title>
+      <description>K-DEX 2026, 역대 최대 규모로 개최…45개국 대표단 참석 / 한화시스템, SAR 군집 위성 개발 사업 수주…3350억원 규모 / 미국, 450억 달러 추가 군비 예산 요청…유럽 및 우크라이나 지원 확대</description>
+      <link>https://ksi850108.github.io/defense-briefing/posts/2026-12-07.html</link>
+      <guid isPermaLink="false">defense-briefing-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/audio/2026-12-07.mp3" length="1035692" type="audio/mpeg" />
+      <itunes:duration>02:09</itunes:duration>
+    </item>
     <item>
       <title>12.06(일) 방산소식 브리핑</title>
       <description>K-방산 수주 급감으로 시총 100조원 감소 / 중국, 우주에서 지상 미사일 요격 시험 성공 시도 / K-DEX 2026, 역대 최대 규모로 45개국 대표단 참석</description>

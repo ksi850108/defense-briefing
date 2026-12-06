@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-07",
+    "short_date": "12.07(월)",
+    "rel_path": "posts/2026-12-07.html",
+    "headlines": [
+      "K-DEX 2026, 역대 최대 규모로 개최…45개국 대표단 참석",
+      "한화시스템, SAR 군집 위성 개발 사업 수주…3350억원 규모",
+      "미국, 450억 달러 추가 군비 예산 요청…유럽 및 우크라이나 지원 확대"
+    ],
+    "article_count": 36,
+    "event_count": 7,
+    "audio_rel_path": "audio/2026-12-07.mp3",
+    "audio_duration_sec": 129.39,
+    "audio_bytes": 1035692,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-06",
     "short_date": "12.06(일)",
     "rel_path": "posts/2026-12-06.html",
