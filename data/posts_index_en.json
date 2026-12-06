@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-07",
+    "short_date": "12.07(Mon)",
+    "rel_path": "en/posts/2026-12-07.html",
+    "headlines": [
+      "K-DEX 2026 to be Held at Record Scale with 45 Countries Participating",
+      "Hanwha Systems Wins SAR Satellite Cluster Development Contract Worth 335 Billion KRW",
+      "U.S. Requests Additional 45 Billion USD Military Budget to Expand Support for Europe and Ukraine"
+    ],
+    "article_count": 36,
+    "event_count": 7,
+    "audio_rel_path": "en/audio/2026-12-07.mp3",
+    "audio_duration_sec": 144.19,
+    "audio_bytes": 865152,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-06",
     "short_date": "12.06(Sun)",
     "rel_path": "en/posts/2026-12-06.html",
