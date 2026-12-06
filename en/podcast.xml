@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
-    <title>Global Defense Daily Briefing (Audio)</title>
+    <title>K-Defense Brief (Audio)</title>
     <link>https://ksi850108.github.io/defense-briefing/en/index.html</link>
     <language>en-us</language>
     <description>Daily 06:00 KST global and South Korean defense briefing audio podcast</description>
-    <lastBuildDate>Sun, 06 Dec 2026 06:04:01 +0900</lastBuildDate>
-    <itunes:author>MyLLM Global Defense Briefing</itunes:author>
+    <lastBuildDate>Sun, 06 Dec 2026 17:12:05 +0900</lastBuildDate>
+    <itunes:author>MyLLM K-Defense Brief</itunes:author>
     <itunes:block>yes</itunes:block>
     <item>
-      <title>12.06(Sun) Global Defense Brief</title>
-      <description>Poland Strengthens Border with Russia by Deploying Additional K2 Tanks and K9 Howitzers / Hanwha Aerospace Achieves 90% Completion Rate in Local Production of K9 Howitzers in Romania / South Korea and the U.S. Discuss Concrete Outcomes to Expand Defense Cooperation</description>
+      <title>12.06(Sun) K-Defense Brief</title>
+      <description>K-Defense Orders Plunge, Market Cap Drops 100 Trillion Won / China Attempts Successful Test of Anti-Missile System from Space / K-DEX 2026 to Be Largest Ever with 45 Countries&#x27; Delegations Attending</description>
       <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-06.html</link>
       <guid isPermaLink="false">defense-briefing-en-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 06:05:00 +0900</pubDate>
-      <enclosure url="https://ksi850108.github.io/defense-briefing/en/audio/2026-12-06.mp3" length="688896" type="audio/mpeg" />
-      <itunes:duration>01:55</itunes:duration>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/en/audio/2026-12-06.mp3" length="835344" type="audio/mpeg" />
+      <itunes:duration>02:19</itunes:duration>
     </item>
     <item>
-      <title>12.05(Sat) Global Defense Brief</title>
+      <title>12.05(Sat) K-Defense Brief</title>
       <description>Poland Deploys South Korean K2 Main Battle Tanks and K9 Howitzers Near Kaliningrad, Announces Immediate Military Intervention Without NATO Support / Hanwha Ocean Proposes Submarine and Frigate Integrated Package to Chile Navy, Suggests Local Construction and Technology Transfer Cooperation / Hanwha Aerospace Signs Agreement with Norway&#x27;s Nammo to Upgrade Artillery Test Infrastructure, Expanding Technical Cooperation After K9 and Chunmoo Exports</description>
       <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-05.html</link>
       <guid isPermaLink="false">defense-briefing-en-2026-12-05</guid>
@@ -27,7 +27,7 @@
       <itunes:duration>01:58</itunes:duration>
     </item>
     <item>
-      <title>12.04(Fri) Global Defense Brief</title>
+      <title>12.04(Fri) K-Defense Brief</title>
       <description>Hanwha Aerospace Forecasts 20.8% Increase in Ground Defense Sales by 2027 / Korean FA-50 Light Attack Aircraft Ranks 2nd Among Top 10 Global Light Attack Aircraft in 2026 / K-DEX 2026 to Be Held at Record Scale with 568 Defense Companies Participating</description>
       <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-04.html</link>
       <guid isPermaLink="false">defense-briefing-en-2026-12-04</guid>
@@ -36,7 +36,7 @@
       <itunes:duration>01:29</itunes:duration>
     </item>
     <item>
-      <title>12.03(Thu) Global Defense Brief</title>
+      <title>12.03(Thu) K-Defense Brief</title>
       <description>Hanwha Aerospace Forecasts 20.8% Increase in Land Defense Sales by 2027 / Hanwha Ocean to Showcase Export Submarine and Frigate at Chile&#x27;s ExpoNaval 2026 / UAE Operating Multi-Layer Air Defense System Including Chunmoo Missiles</description>
       <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-03.html</link>
       <guid isPermaLink="false">defense-briefing-en-2026-12-03</guid>
@@ -45,7 +45,7 @@
       <itunes:duration>02:05</itunes:duration>
     </item>
     <item>
-      <title>12.02(Wed) Global Defense Brief</title>
+      <title>12.02(Wed) K-Defense Brief</title>
       <description>Hanwha Aerospace Forecasts 20.8% Increase in Ground Defense Sales by 2027 / UAE Deploys South Korean-Made Chunmoo Missiles to Strengthen Air Defense / K-DEX 2026 to Be Held at Record Scale with 568 Participating Companies</description>
       <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-02.html</link>
       <guid isPermaLink="false">defense-briefing-en-2026-12-02</guid>
@@ -54,7 +54,7 @@
       <itunes:duration>01:29</itunes:duration>
     </item>
     <item>
-      <title>12.01(Tue) Global Defense Brief</title>
+      <title>12.01(Tue) K-Defense Brief</title>
       <description>Ukraine adapts defense procurement to combat needs / Pentagon seeks billions for new munitions storage / Hanwha Aerospace expands K9 export and precision tech</description>
       <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-01.html</link>
       <guid isPermaLink="false">defense-briefing-en-2026-12-01</guid>
