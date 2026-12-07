@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-08",
+    "short_date": "12.08(Tue)",
+    "rel_path": "en/posts/2026-12-08.html",
+    "headlines": [
+      "Hanwha Ocean Proposes Custom Frigates and Submarines to Chile Navy, Targets South American Maritime Defense Market",
+      "Hanwha to Showcase Space and AI-Based 'Ultra-Connected Integrated Defense Solution' at K-DEX 2026",
+      "Hanwha Aerospace Plans to Supply Additional 146 K9PL Howitzers to Poland"
+    ],
+    "article_count": 36,
+    "event_count": 7,
+    "audio_rel_path": "en/audio/2026-12-08.mp3",
+    "audio_duration_sec": 151.2,
+    "audio_bytes": 907200,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-07",
     "short_date": "12.07(Mon)",
     "rel_path": "en/posts/2026-12-07.html",
