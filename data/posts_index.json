@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-09",
+    "short_date": "12.09(수)",
+    "rel_path": "posts/2026-12-09.html",
+    "headlines": [
+      "K-DEX 2026에서 현대로템, 수출형 K2 전차와 궤도형 무인로봇 등 차세대 지상무기체계 공개",
+      "한화에어로스페이스, 프랑스와 '천무'와 '썬다트' 연계해 유럽 및 글로벌 장거리 정밀타격 시장 공략",
+      "국방부, 폴란드와 상호군수지원 MOU 체결…방산 협력 고도화"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-09.mp3",
+    "audio_duration_sec": 133.56,
+    "audio_bytes": 1069100,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-08",
     "short_date": "12.08(화)",
     "rel_path": "posts/2026-12-08.html",

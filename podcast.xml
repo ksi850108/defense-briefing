@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/index.html</link>
     <language>ko-kr</language>
     <description>매일 아침 06:00 국내외 방산 뉴스 핵심 요약 음성 브리핑</description>
-    <lastBuildDate>Tue, 08 Dec 2026 06:04:20 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:04:26 +0900</lastBuildDate>
     <itunes:author>MyLLM Defense Briefing</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.09(수) 방산소식 브리핑</title>
+      <description>K-DEX 2026에서 현대로템, 수출형 K2 전차와 궤도형 무인로봇 등 차세대 지상무기체계 공개 / 한화에어로스페이스, 프랑스와 &#x27;천무&#x27;와 &#x27;썬다트&#x27; 연계해 유럽 및 글로벌 장거리 정밀타격 시장 공략 / 국방부, 폴란드와 상호군수지원 MOU 체결…방산 협력 고도화</description>
+      <link>https://ksi850108.github.io/defense-briefing/posts/2026-12-09.html</link>
+      <guid isPermaLink="false">defense-briefing-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/audio/2026-12-09.mp3" length="1069100" type="audio/mpeg" />
+      <itunes:duration>02:14</itunes:duration>
+    </item>
     <item>
       <title>12.08(화) 방산소식 브리핑</title>
       <description>한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…남미 해양방산 시장 공략 / 한화, K-DEX 2026에서 우주·AI 기반 ‘초연결 통합 방산 솔루션’ 공개 / 한화에어로스페이스, 폴란드에 K9PL 자주포 146문 추가 공급 계획</description>
