@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-09",
+    "short_date": "12.09(Wed)",
+    "rel_path": "en/posts/2026-12-09.html",
+    "headlines": [
+      "Hyundai Rotem to showcase next-gen land weapon systems, including export version of K2 tanks and rail-based unmanned robots at K-DEX 2026",
+      "Hanwha Aerospace to expand long-range precision strike market in Europe and globally through cooperation with France on 'Chunmoo' and 'Sundart'",
+      "MOU signed between the Ministry of Defense and Poland to enhance defense cooperation"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-09.mp3",
+    "audio_duration_sec": 143.66,
+    "audio_bytes": 861984,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-08",
     "short_date": "12.08(Tue)",
     "rel_path": "en/posts/2026-12-08.html",
