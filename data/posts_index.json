@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-10",
+    "short_date": "12.10(목)",
+    "rel_path": "posts/2026-12-10.html",
+    "headlines": [
+      "K-DEX 2026에서 드론과 대드론 기술이 전시장을 주도하며 방산 산업의 미래 전략이 드러났다.",
+      "한화에어로스페이스와 프랑스 방산 기업이 협력해 '천무'를 중심으로 글로벌 시장 확대에 나섰다.",
+      "한국과 쿠웨이트가 방산 협력 양해각서를 체결하며 중동 시장 진출 기회를 확대했다."
+    ],
+    "article_count": 36,
+    "event_count": 4,
+    "audio_rel_path": "audio/2026-12-10.mp3",
+    "audio_duration_sec": 120.05,
+    "audio_bytes": 961004,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-09",
     "short_date": "12.09(수)",
     "rel_path": "posts/2026-12-09.html",
