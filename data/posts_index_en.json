@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-10",
+    "short_date": "12.10(Thu)",
+    "rel_path": "en/posts/2026-12-10.html",
+    "headlines": [
+      "Drones and anti-drone technologies led the exhibition at K-DEX 2026, revealing the future strategy of the defense industry.",
+      "Hanwha Aerospace and a French defense company are collaborating to expand their global market presence, focusing on the 'Chunmoo'.",
+      "South Korea and Kuwait signed a defense cooperation MoU, expanding opportunities to enter the Middle East market."
+    ],
+    "article_count": 36,
+    "event_count": 4,
+    "audio_rel_path": "en/audio/2026-12-10.mp3",
+    "audio_duration_sec": 116.45,
+    "audio_bytes": 698688,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-09",
     "short_date": "12.09(Wed)",
     "rel_path": "en/posts/2026-12-09.html",
