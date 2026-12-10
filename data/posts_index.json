@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-11",
+    "short_date": "12.11(금)",
+    "rel_path": "posts/2026-12-11.html",
+    "headlines": [
+      "한화에어로스페이스, 노르웨이와 727억원 규모 K9 포탑 시뮬레이터 공급 계약 체결",
+      "KAI, 드론 위협 대응을 위한 ‘미르온’ 전투실험 추진",
+      "한화에어로스페이스, K-DEX 2026에서 신형 무기체계 7종 공개"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-11.mp3",
+    "audio_duration_sec": 139.88,
+    "audio_bytes": 1119596,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-10",
     "short_date": "12.10(목)",
     "rel_path": "posts/2026-12-10.html",
