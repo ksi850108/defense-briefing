@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-11",
+    "short_date": "12.11(Fri)",
+    "rel_path": "en/posts/2026-12-11.html",
+    "headlines": [
+      "Hanwha Aerospace Signs 72.7 Billion KRW Contract with Norway for K9 Gun turret Simulator Supply",
+      "KAI to Promote Combat Experiment 'Mirion' for Drone Threat Response",
+      "Hanwha Aerospace to Display 7 New Weapon Systems at K-DEX 2026"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-11.mp3",
+    "audio_duration_sec": 133.03,
+    "audio_bytes": 798192,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-10",
     "short_date": "12.10(Thu)",
     "rel_path": "en/posts/2026-12-10.html",
