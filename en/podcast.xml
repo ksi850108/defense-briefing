@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/en/index.html</link>
     <language>en-us</language>
     <description>Daily 06:00 KST global and South Korean defense briefing audio podcast</description>
-    <lastBuildDate>Fri, 11 Dec 2026 06:05:10 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:06:24 +0900</lastBuildDate>
     <itunes:author>MyLLM K-Defense Brief</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.12(Sat) K-Defense Brief</title>
+      <description>Hanwha Aerospace Signs 727 Billion KRW Export Contract with Norway for K9 Gun Simulator / Hyundai Rotem to Showcase Unmanned Vehicles and Robots at K-DEX 2026 for Future Land Combat Systems / Korea Aerospace &amp; Defense Industries (KAI) Unveils First Public Display of KAH, a Multi-Purpose Attack Helicopter for the Army</description>
+      <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-12.html</link>
+      <guid isPermaLink="false">defense-briefing-en-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 06:05:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/en/audio/2026-12-12.mp3" length="827712" type="audio/mpeg" />
+      <itunes:duration>02:18</itunes:duration>
+    </item>
     <item>
       <title>12.11(Fri) K-Defense Brief</title>
       <description>Hanwha Aerospace Signs 72.7 Billion KRW Contract with Norway for K9 Gun turret Simulator Supply / KAI to Promote Combat Experiment &#x27;Mirion&#x27; for Drone Threat Response / Hanwha Aerospace to Display 7 New Weapon Systems at K-DEX 2026</description>

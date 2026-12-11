@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-12",
+    "short_date": "12.12(Sat)",
+    "rel_path": "en/posts/2026-12-12.html",
+    "headlines": [
+      "Hanwha Aerospace Signs 727 Billion KRW Export Contract with Norway for K9 Gun Simulator",
+      "Hyundai Rotem to Showcase Unmanned Vehicles and Robots at K-DEX 2026 for Future Land Combat Systems",
+      "Korea Aerospace & Defense Industries (KAI) Unveils First Public Display of KAH, a Multi-Purpose Attack Helicopter for the Army"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-12.mp3",
+    "audio_duration_sec": 137.95,
+    "audio_bytes": 827712,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-11",
     "short_date": "12.11(Fri)",
     "rel_path": "en/posts/2026-12-11.html",
