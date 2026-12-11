@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/index.html</link>
     <language>ko-kr</language>
     <description>매일 아침 06:00 국내외 방산 뉴스 핵심 요약 음성 브리핑</description>
-    <lastBuildDate>Fri, 11 Dec 2026 06:04:20 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:05:33 +0900</lastBuildDate>
     <itunes:author>MyLLM Defense Briefing</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.12(토) 방산소식 브리핑</title>
+      <description>한화에어로스페이스, 노르웨이와 K9 포탑 시뮬레이터 727억원 수출 계약 체결 / 현대로템, K-DEX 2026에서 무인차량·로봇 등 미래 지상전 체계 공개 / 한국항공우주산업, 육군용 다목적 공격헬기 &#x27;KAH&#x27; 첫 공개</description>
+      <link>https://ksi850108.github.io/defense-briefing/posts/2026-12-12.html</link>
+      <guid isPermaLink="false">defense-briefing-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/audio/2026-12-12.mp3" length="1001900" type="audio/mpeg" />
+      <itunes:duration>02:05</itunes:duration>
+    </item>
     <item>
       <title>12.11(금) 방산소식 브리핑</title>
       <description>한화에어로스페이스, 노르웨이와 727억원 규모 K9 포탑 시뮬레이터 공급 계약 체결 / KAI, 드론 위협 대응을 위한 ‘미르온’ 전투실험 추진 / 한화에어로스페이스, K-DEX 2026에서 신형 무기체계 7종 공개</description>
