@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-13",
+    "short_date": "12.13(일)",
+    "rel_path": "posts/2026-12-13.html",
+    "headlines": [
+      "한국 방산 4사, 2026년 1~10월 수주액 6조 5000억 원에 그쳐, 중국과의 경쟁 심화",
+      "현대로템, K2 전차 개량형에 30mm RCWS와 KAPS 능동방호체계 탑재",
+      "필리핀, KAI FA-50PH 블록70 2대 추가 도입, AESA 레이더와 공중급유 장착"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-13.mp3",
+    "audio_duration_sec": 106.41,
+    "audio_bytes": 851756,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-12",
     "short_date": "12.12(토)",
     "rel_path": "posts/2026-12-12.html",

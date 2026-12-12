@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/index.html</link>
     <language>ko-kr</language>
     <description>매일 아침 06:00 국내외 방산 뉴스 핵심 요약 음성 브리핑</description>
-    <lastBuildDate>Sat, 12 Dec 2026 06:05:33 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:05:18 +0900</lastBuildDate>
     <itunes:author>MyLLM Defense Briefing</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.13(일) 방산소식 브리핑</title>
+      <description>한국 방산 4사, 2026년 1~10월 수주액 6조 5000억 원에 그쳐, 중국과의 경쟁 심화 / 현대로템, K2 전차 개량형에 30mm RCWS와 KAPS 능동방호체계 탑재 / 필리핀, KAI FA-50PH 블록70 2대 추가 도입, AESA 레이더와 공중급유 장착</description>
+      <link>https://ksi850108.github.io/defense-briefing/posts/2026-12-13.html</link>
+      <guid isPermaLink="false">defense-briefing-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/audio/2026-12-13.mp3" length="851756" type="audio/mpeg" />
+      <itunes:duration>01:46</itunes:duration>
+    </item>
     <item>
       <title>12.12(토) 방산소식 브리핑</title>
       <description>한화에어로스페이스, 노르웨이와 K9 포탑 시뮬레이터 727억원 수출 계약 체결 / 현대로템, K-DEX 2026에서 무인차량·로봇 등 미래 지상전 체계 공개 / 한국항공우주산업, 육군용 다목적 공격헬기 &#x27;KAH&#x27; 첫 공개</description>
