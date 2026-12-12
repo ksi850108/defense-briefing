@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-13",
+    "short_date": "12.13(Sun)",
+    "rel_path": "en/posts/2026-12-13.html",
+    "headlines": [
+      "South Korea's 4 Major Defense Companies Secure 6.5 Trillion Won in Orders for 2026 Q1-Q4, Intensifying Competition with China",
+      "Hyundai Rotem Equips K2 Tank Upgrade with 30mm RCWS and KAPS Active Protection System",
+      "Philippines Adds 2 More KAI FA-50PH Block 70s, Featuring AESA Radar and In-Flight Refueling"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-13.mp3",
+    "audio_duration_sec": 122.83,
+    "audio_bytes": 736992,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-12",
     "short_date": "12.12(Sat)",
     "rel_path": "en/posts/2026-12-12.html",
