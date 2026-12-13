@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-14",
+    "short_date": "12.14(월)",
+    "rel_path": "posts/2026-12-14.html",
+    "headlines": [
+      "한국 K-DEX 2026에서 말레이시아 군 고위 인사가 K2 전차와 천무 다연장로켓 관심",
+      "K-DEX 2026에서 K방산 기업들이 AI·무인체계 중심으로 글로벌 시장 확대 전략 발표",
+      "현대로템, 무인포탑전차 K-2NT 개발 중이며 K-3 전차 기술 개발 계획 발표"
+    ],
+    "article_count": 36,
+    "event_count": 4,
+    "audio_rel_path": "audio/2026-12-14.mp3",
+    "audio_duration_sec": 117.48,
+    "audio_bytes": 940460,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-13",
     "short_date": "12.13(일)",
     "rel_path": "posts/2026-12-13.html",
