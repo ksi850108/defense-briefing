@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-14",
+    "short_date": "12.14(Mon)",
+    "rel_path": "en/posts/2026-12-14.html",
+    "headlines": [
+      "Malaysian military officials show interest in K2 main battle tank and Chunmoo multiple rocket launcher at K-DEX 2026",
+      "Korean defense firms announce global market expansion strategies centered on AI and unmanned systems at K-DEX 2026",
+      "Hyundai Rotem developing unmanned turret tank K-2NT and plans to develop K-3 main battle tank technology"
+    ],
+    "article_count": 36,
+    "event_count": 4,
+    "audio_rel_path": "en/audio/2026-12-14.mp3",
+    "audio_duration_sec": 125.47,
+    "audio_bytes": 752832,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-13",
     "short_date": "12.13(Sun)",
     "rel_path": "en/posts/2026-12-13.html",

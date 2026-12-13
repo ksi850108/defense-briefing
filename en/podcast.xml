@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/en/index.html</link>
     <language>en-us</language>
     <description>Daily 06:00 KST global and South Korean defense briefing audio podcast</description>
-    <lastBuildDate>Sun, 13 Dec 2026 06:05:56 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:07:19 +0900</lastBuildDate>
     <itunes:author>MyLLM K-Defense Brief</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.14(Mon) K-Defense Brief</title>
+      <description>Malaysian military officials show interest in K2 main battle tank and Chunmoo multiple rocket launcher at K-DEX 2026 / Korean defense firms announce global market expansion strategies centered on AI and unmanned systems at K-DEX 2026 / Hyundai Rotem developing unmanned turret tank K-2NT and plans to develop K-3 main battle tank technology</description>
+      <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-14.html</link>
+      <guid isPermaLink="false">defense-briefing-en-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 06:05:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/en/audio/2026-12-14.mp3" length="752832" type="audio/mpeg" />
+      <itunes:duration>02:05</itunes:duration>
+    </item>
     <item>
       <title>12.13(Sun) K-Defense Brief</title>
       <description>South Korea&#x27;s 4 Major Defense Companies Secure 6.5 Trillion Won in Orders for 2026 Q1-Q4, Intensifying Competition with China / Hyundai Rotem Equips K2 Tank Upgrade with 30mm RCWS and KAPS Active Protection System / Philippines Adds 2 More KAI FA-50PH Block 70s, Featuring AESA Radar and In-Flight Refueling</description>
