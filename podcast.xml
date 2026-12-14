@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/index.html</link>
     <language>ko-kr</language>
     <description>매일 아침 06:00 국내외 방산 뉴스 핵심 요약 음성 브리핑</description>
-    <lastBuildDate>Mon, 14 Dec 2026 08:06:36 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:05:56 +0900</lastBuildDate>
     <itunes:author>MyLLM Defense Briefing</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.15(화) 방산소식 브리핑</title>
+      <description>한국 방산업체, 드론 대응을 위한 HPM 및 레이저 기술 협력 확대 / 한국 방산, 유럽·중동에 주요 무기 수출 성과로 글로벌 시장 진입 / 한화오션, 고선가 상선과 KDDX 수주로 실적 개선, MRO 확대</description>
+      <link>https://ksi850108.github.io/defense-briefing/posts/2026-12-15.html</link>
+      <guid isPermaLink="false">defense-briefing-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/audio/2026-12-15.mp3" length="1090604" type="audio/mpeg" />
+      <itunes:duration>02:16</itunes:duration>
+    </item>
     <item>
       <title>12.14(월) 방산소식 브리핑</title>
       <description>한국 K-DEX 2026에서 말레이시아 군 고위 인사가 K2 전차와 천무 다연장로켓 관심 / K-DEX 2026에서 K방산 기업들이 AI·무인체계 중심으로 글로벌 시장 확대 전략 발표 / 현대로템, 무인포탑전차 K-2NT 개발 중이며 K-3 전차 기술 개발 계획 발표</description>
