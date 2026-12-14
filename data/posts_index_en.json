@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-15",
+    "short_date": "12.15(Tue)",
+    "rel_path": "en/posts/2026-12-15.html",
+    "headlines": [
+      "South Korean defense companies expand HPM and laser technology cooperation for drone response",
+      "South Korean defense industry achieves major arms exports to Europe and the Middle East, entering global markets",
+      "Hanwha Ocean improves performance with high-speed container ship and KDDX orders, expands MRO"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-15.mp3",
+    "audio_duration_sec": 149.69,
+    "audio_bytes": 898128,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-14",
     "short_date": "12.14(Mon)",
     "rel_path": "en/posts/2026-12-14.html",

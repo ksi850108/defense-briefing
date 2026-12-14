@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/en/index.html</link>
     <language>en-us</language>
     <description>Daily 06:00 KST global and South Korean defense briefing audio podcast</description>
-    <lastBuildDate>Mon, 14 Dec 2026 08:07:19 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:06:34 +0900</lastBuildDate>
     <itunes:author>MyLLM K-Defense Brief</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.15(Tue) K-Defense Brief</title>
+      <description>South Korean defense companies expand HPM and laser technology cooperation for drone response / South Korean defense industry achieves major arms exports to Europe and the Middle East, entering global markets / Hanwha Ocean improves performance with high-speed container ship and KDDX orders, expands MRO</description>
+      <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-15.html</link>
+      <guid isPermaLink="false">defense-briefing-en-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:05:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/en/audio/2026-12-15.mp3" length="898128" type="audio/mpeg" />
+      <itunes:duration>02:30</itunes:duration>
+    </item>
     <item>
       <title>12.14(Mon) K-Defense Brief</title>
       <description>Malaysian military officials show interest in K2 main battle tank and Chunmoo multiple rocket launcher at K-DEX 2026 / Korean defense firms announce global market expansion strategies centered on AI and unmanned systems at K-DEX 2026 / Hyundai Rotem developing unmanned turret tank K-2NT and plans to develop K-3 main battle tank technology</description>
