@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-16",
+    "short_date": "12.16(Wed)",
+    "rel_path": "en/posts/2026-12-16.html",
+    "headlines": [
+      "South Korean defense firms to showcase K2 tanks, radar at Vietnam defense expo",
+      "KAI to test anti-drone radar on helicopter",
+      "Hanwha Aerospace to build cooperation framework for expanding European market"
+    ],
+    "article_count": 36,
+    "event_count": 4,
+    "audio_rel_path": "en/audio/2026-12-16.mp3",
+    "audio_duration_sec": 119.14,
+    "audio_bytes": 714816,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-15",
     "short_date": "12.15(Tue)",
     "rel_path": "en/posts/2026-12-15.html",
