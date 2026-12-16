@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-17",
+    "short_date": "12.17(Thu)",
+    "rel_path": "en/posts/2026-12-17.html",
+    "headlines": [
+      "Defense Procurement Agency Hosts 'Team-ACE' Meeting to Ensure NATO Compatibility of K-Ammunition",
+      "Hanwha Aerospace Ships K9PL Howitzers to Poland Ahead of Schedule, Expanding Exports",
+      "LIG D&A Signs 255.9 Billion Won Production Contract for Long-Range Radar with DAPA"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-17.mp3",
+    "audio_duration_sec": 175.51,
+    "audio_bytes": 1053072,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-16",
     "short_date": "12.16(Wed)",
     "rel_path": "en/posts/2026-12-16.html",
