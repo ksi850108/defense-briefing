@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-18",
+    "short_date": "12.18(Fri)",
+    "rel_path": "en/posts/2026-12-18.html",
+    "headlines": [
+      "Korea and Peru Expand Submarine Co-Construction and K2 Tank/FA-50 Cooperation",
+      "KF-21 Development Cost Finalized at 67 Trillion KRW, Cost Calculation Completed",
+      "KAI Begins Development of Long-Range Low-Cost Consumable UAV KAI-LUCAS"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-18.mp3",
+    "audio_duration_sec": 118.51,
+    "audio_bytes": 711072,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-17",
     "short_date": "12.17(Thu)",
     "rel_path": "en/posts/2026-12-17.html",
