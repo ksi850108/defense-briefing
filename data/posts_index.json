@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-18",
+    "short_date": "12.18(금)",
+    "rel_path": "posts/2026-12-18.html",
+    "headlines": [
+      "한국과 페루, 잠수함 공동건조 및 K2 전차·FA-50 협력 확대",
+      "KF-21 개발비 6.7조원 최종 확정, 원가정산 완료",
+      "KAI, 장거리 저가 소모성 무인기 KAI-LUCAS 개발 착수"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-18.mp3",
+    "audio_duration_sec": 116.14,
+    "audio_bytes": 929708,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-17",
     "short_date": "12.17(목)",
     "rel_path": "posts/2026-12-17.html",
