@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-21",
+    "short_date": "12.21(월)",
+    "rel_path": "posts/2026-12-21.html",
+    "headlines": [
+      "한국과 페루, 방산 협력 청사진 발표했지만 대형 계약은 아직 못 체결",
+      "KAI, 저비용 요격무기 개발로 전장의 '가성비' 시대 대응",
+      "KAI, 장거리 저가 소모성 무인기 KAI-LUCAS 개발 완료"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-21.mp3",
+    "audio_duration_sec": 112.82,
+    "audio_bytes": 903212,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-18",
     "short_date": "12.18(금)",
     "rel_path": "posts/2026-12-18.html",

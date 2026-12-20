@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/index.html</link>
     <language>ko-kr</language>
     <description>매일 아침 06:00 국내외 방산 뉴스 핵심 요약 음성 브리핑</description>
-    <lastBuildDate>Fri, 18 Dec 2026 06:04:04 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:05:33 +0900</lastBuildDate>
     <itunes:author>MyLLM Defense Briefing</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.21(월) 방산소식 브리핑</title>
+      <description>한국과 페루, 방산 협력 청사진 발표했지만 대형 계약은 아직 못 체결 / KAI, 저비용 요격무기 개발로 전장의 &#x27;가성비&#x27; 시대 대응 / KAI, 장거리 저가 소모성 무인기 KAI-LUCAS 개발 완료</description>
+      <link>https://ksi850108.github.io/defense-briefing/posts/2026-12-21.html</link>
+      <guid isPermaLink="false">defense-briefing-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/audio/2026-12-21.mp3" length="903212" type="audio/mpeg" />
+      <itunes:duration>01:53</itunes:duration>
+    </item>
     <item>
       <title>12.18(금) 방산소식 브리핑</title>
       <description>한국과 페루, 잠수함 공동건조 및 K2 전차·FA-50 협력 확대 / KF-21 개발비 6.7조원 최종 확정, 원가정산 완료 / KAI, 장거리 저가 소모성 무인기 KAI-LUCAS 개발 착수</description>
