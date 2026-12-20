@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-21",
+    "short_date": "12.21(Mon)",
+    "rel_path": "en/posts/2026-12-21.html",
+    "headlines": [
+      "South Korea and Peru announce defense cooperation roadmap, but major contracts remain unsealed",
+      "KAI develops low-cost anti-air weapon to address battlefield 'cost-effectiveness' era",
+      "KAI completes development of long-range, low-cost expendable UAV KAI-LUCAS"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-21.mp3",
+    "audio_duration_sec": 127.25,
+    "audio_bytes": 763488,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-18",
     "short_date": "12.18(Fri)",
     "rel_path": "en/posts/2026-12-18.html",
