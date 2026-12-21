@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/en/index.html</link>
     <language>en-us</language>
     <description>Daily 06:00 KST global and South Korean defense briefing audio podcast</description>
-    <lastBuildDate>Mon, 21 Dec 2026 06:06:36 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:06:33 +0900</lastBuildDate>
     <itunes:author>MyLLM K-Defense Brief</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.22(Tue) K-Defense Brief</title>
+      <description>Hanwha Aerospace Signs 861.2 Billion Won Third Production Contract for 30mm Wheeled Anti-Aircraft Gun &#x27;Cheonho&#x27; with DAPA / KAI Successfully Conducts Composite Flight Test of FA-50 and AAP-150 UAV / Hanwha Aerospace Announces Plan to Issue 500 Billion Won Corporate Bonds</description>
+      <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-22.html</link>
+      <guid isPermaLink="false">defense-briefing-en-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:05:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/en/audio/2026-12-22.mp3" length="888336" type="audio/mpeg" />
+      <itunes:duration>02:28</itunes:duration>
+    </item>
     <item>
       <title>12.21(Mon) K-Defense Brief</title>
       <description>South Korea and Peru announce defense cooperation roadmap, but major contracts remain unsealed / KAI develops low-cost anti-air weapon to address battlefield &#x27;cost-effectiveness&#x27; era / KAI completes development of long-range, low-cost expendable UAV KAI-LUCAS</description>
