@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/index.html</link>
     <language>ko-kr</language>
     <description>매일 아침 06:00 국내외 방산 뉴스 핵심 요약 음성 브리핑</description>
-    <lastBuildDate>Mon, 21 Dec 2026 06:05:33 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:05:24 +0900</lastBuildDate>
     <itunes:author>MyLLM Defense Briefing</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.22(화) 방산소식 브리핑</title>
+      <description>한화에어로스페이스, 방위사업청과 8612억원 규모 대공포 &#x27;천호&#x27; 3차 양산계약 체결 / KAI, FA-50과 AAP-150 무인기 복합비행시험 성공 / 한화에어로스페이스, 5000억원 규모 회사채 발행 계획 발표</description>
+      <link>https://ksi850108.github.io/defense-briefing/posts/2026-12-22.html</link>
+      <guid isPermaLink="false">defense-briefing-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/audio/2026-12-22.mp3" length="1104812" type="audio/mpeg" />
+      <itunes:duration>02:18</itunes:duration>
+    </item>
     <item>
       <title>12.21(월) 방산소식 브리핑</title>
       <description>한국과 페루, 방산 협력 청사진 발표했지만 대형 계약은 아직 못 체결 / KAI, 저비용 요격무기 개발로 전장의 &#x27;가성비&#x27; 시대 대응 / KAI, 장거리 저가 소모성 무인기 KAI-LUCAS 개발 완료</description>
