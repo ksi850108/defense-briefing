@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-23",
+    "short_date": "12.23(수)",
+    "rel_path": "posts/2026-12-23.html",
+    "headlines": [
+      "HD현대중공업, 탄도미사일 요격 가능한 정약용함 해군에 조기 인도",
+      "한화에어로스페이스, 8,612억 원 규모 3차 천호 대공포 양산 계약 체결",
+      "KAI, FA-50과 AAP-150 무인기 복합비행시험 성공, AI 기반 자율비행 검증"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-23.mp3",
+    "audio_duration_sec": 99.62,
+    "audio_bytes": 797612,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-22",
     "short_date": "12.22(화)",
     "rel_path": "posts/2026-12-22.html",
