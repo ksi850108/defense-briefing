@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-23",
+    "short_date": "12.23(Wed)",
+    "rel_path": "en/posts/2026-12-23.html",
+    "headlines": [
+      "HD Hyundai Heavy Industries Delivers Daesan Jeongyak Yong-class Ship to Navy Ahead of Schedule",
+      "Hanwha Aerospace Signs 8,612 Billion Won Contract for Third Batch Production of Cheonho Anti-Aircraft Gun",
+      "KAI Successfully Conducts Composite Flight Test of FA-50 and AAP-150 UAV, Verifies AI-Based Autonomous Flight"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-23.mp3",
+    "audio_duration_sec": 114.86,
+    "audio_bytes": 689184,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-22",
     "short_date": "12.22(Tue)",
     "rel_path": "en/posts/2026-12-22.html",
