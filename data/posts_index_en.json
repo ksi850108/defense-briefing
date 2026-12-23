@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-24",
+    "short_date": "12.24(Thu)",
+    "rel_path": "en/posts/2026-12-24.html",
+    "headlines": [
+      "Hanwha Systems Signs 16.53 Billion Won Production Contract for Additional Laser Air Defense Weapon Block-I Units",
+      "K2 Main Battle Tanks 4th Batch Production Features Fully Domestic Power Pack, Enhancing Competitiveness",
+      "Hanwha Aerospace Reveals 7 New Combat Vehicles, Expanding Ground Forces Capabilities"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "en/audio/2026-12-24.mp3",
+    "audio_duration_sec": 152.66,
+    "audio_bytes": 915984,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-23",
     "short_date": "12.23(Wed)",
     "rel_path": "en/posts/2026-12-23.html",

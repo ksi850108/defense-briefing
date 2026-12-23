@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/en/index.html</link>
     <language>en-us</language>
     <description>Daily 06:00 KST global and South Korean defense briefing audio podcast</description>
-    <lastBuildDate>Wed, 23 Dec 2026 06:06:12 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:05:43 +0900</lastBuildDate>
     <itunes:author>MyLLM K-Defense Brief</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12.24(Thu) K-Defense Brief</title>
+      <description>Hanwha Systems Signs 16.53 Billion Won Production Contract for Additional Laser Air Defense Weapon Block-I Units / K2 Main Battle Tanks 4th Batch Production Features Fully Domestic Power Pack, Enhancing Competitiveness / Hanwha Aerospace Reveals 7 New Combat Vehicles, Expanding Ground Forces Capabilities</description>
+      <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-24.html</link>
+      <guid isPermaLink="false">defense-briefing-en-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:05:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/en/audio/2026-12-24.mp3" length="915984" type="audio/mpeg" />
+      <itunes:duration>02:33</itunes:duration>
+    </item>
     <item>
       <title>12.23(Wed) K-Defense Brief</title>
       <description>HD Hyundai Heavy Industries Delivers Daesan Jeongyak Yong-class Ship to Navy Ahead of Schedule / Hanwha Aerospace Signs 8,612 Billion Won Contract for Third Batch Production of Cheonho Anti-Aircraft Gun / KAI Successfully Conducts Composite Flight Test of FA-50 and AAP-150 UAV, Verifies AI-Based Autonomous Flight</description>
