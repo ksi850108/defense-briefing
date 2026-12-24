@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-25",
+    "short_date": "12.25(Fri)",
+    "rel_path": "en/posts/2026-12-25.html",
+    "headlines": [
+      "KAI to Strengthen KF-21 and FA-50 Export to Southeast Asia and Middle East Next Year",
+      "Hanwha Aerospace Signs Third Production Contract for 30mm Anti-Aircraft Gun 'Cheonho'",
+      "U.S. Announces Restrictions on Military 3D Printer Purchases"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "en/audio/2026-12-25.mp3",
+    "audio_duration_sec": 156.31,
+    "audio_bytes": 937872,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-24",
     "short_date": "12.24(Thu)",
     "rel_path": "en/posts/2026-12-24.html",
