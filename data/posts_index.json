@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-25",
+    "short_date": "12.25(금)",
+    "rel_path": "posts/2026-12-25.html",
+    "headlines": [
+      "KAI, 내년 동남아·중동에서 KF-21 및 FA-50 수출 강화",
+      "한화에어로스페이스, 30㎜ 대공포 '천호' 3차 양산 계약 체결",
+      "미국, 군사용 3D 프린터 구매 제한 조치 발표"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "audio/2026-12-25.mp3",
+    "audio_duration_sec": 133.1,
+    "audio_bytes": 1065452,
+    "audio_engine": "qwen3_tts"
+  },
+  {
     "date": "2026-12-24",
     "short_date": "12.24(목)",
     "rel_path": "posts/2026-12-24.html",
@@ -457,11 +473,7 @@
       "경남도, K-방산에 8200억 원 규모의 상생금융 지원으로 함정 부품 국산화 추진"
     ],
     "article_count": 20,
-    "event_count": 2,
-    "audio_rel_path": "audio/2026-11-24.mp3",
-    "audio_duration_sec": 93.52,
-    "audio_bytes": 748652,
-    "audio_engine": "qwen3_tts"
+    "event_count": 2
   },
   {
     "date": "2026-11-23",
