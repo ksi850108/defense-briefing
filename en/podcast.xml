@@ -5,9 +5,18 @@
     <link>https://ksi850108.github.io/defense-briefing/en/index.html</link>
     <language>en-us</language>
     <description>Daily 06:00 KST global and South Korean defense briefing audio podcast</description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:05:32 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:05:16 +0900</lastBuildDate>
     <itunes:author>MyLLM K-Defense Brief</itunes:author>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>1.01(Fri) K-Defense Brief</title>
+      <description>US Strengthens Response to Russian High-Speed Drones with Low-Cost Air Defense System / Hanwha Aerospace Receives Combat Suitability Certification for K9A2 Self-Propelled Howitzer / KAI Completes Delivery of 8th KF-21 Production Unit to Air Force; 100% Annual Target Achieved</description>
+      <link>https://ksi850108.github.io/defense-briefing/en/posts/2027-01-01.html</link>
+      <guid isPermaLink="false">defense-briefing-en-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:05:00 +0900</pubDate>
+      <enclosure url="https://ksi850108.github.io/defense-briefing/en/audio/2027-01-01.mp3" length="701856" type="audio/mpeg" />
+      <itunes:duration>01:57</itunes:duration>
+    </item>
     <item>
       <title>12.31(Thu) K-Defense Brief</title>
       <description>Hanwha Aerospace Delivers First Domestic Anti-Tank Guided Missile &#x27;Cheonjeom&#x27; and Plans to Supply to Military by 2028 / Hyundai Rotem Signs Production Contract for K2 Main Battle Tanks for Marines, Supplying 372.9 Billion KRW Worth by 2030 / U.S. Expands Defense Budget to 1.45 Trillion Dollars in Response to China&#x27;s Military Expansion</description>
@@ -241,15 +250,6 @@
       <pubDate>Wed, 02 Dec 2026 06:05:00 +0900</pubDate>
       <enclosure url="https://ksi850108.github.io/defense-briefing/en/audio/2026-12-02.mp3" length="531072" type="audio/mpeg" />
       <itunes:duration>01:29</itunes:duration>
-    </item>
-    <item>
-      <title>12.01(Tue) K-Defense Brief</title>
-      <description>Ukraine adapts defense procurement to combat needs / Pentagon seeks billions for new munitions storage / Hanwha Aerospace expands K9 export and precision tech</description>
-      <link>https://ksi850108.github.io/defense-briefing/en/posts/2026-12-01.html</link>
-      <guid isPermaLink="false">defense-briefing-en-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 06:05:00 +0900</pubDate>
-      <enclosure url="https://ksi850108.github.io/defense-briefing/en/audio/2026-12-01.mp3" length="856368" type="audio/mpeg" />
-      <itunes:duration>02:23</itunes:duration>
     </item>
   </channel>
 </rss>

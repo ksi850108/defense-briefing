@@ -1,5 +1,21 @@
 [
   {
+    "date": "2027-01-01",
+    "short_date": "1.01(Fri)",
+    "rel_path": "en/posts/2027-01-01.html",
+    "headlines": [
+      "US Strengthens Response to Russian High-Speed Drones with Low-Cost Air Defense System",
+      "Hanwha Aerospace Receives Combat Suitability Certification for K9A2 Self-Propelled Howitzer",
+      "KAI Completes Delivery of 8th KF-21 Production Unit to Air Force; 100% Annual Target Achieved"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "en/audio/2027-01-01.mp3",
+    "audio_duration_sec": 116.98,
+    "audio_bytes": 701856,
+    "audio_engine": "edge_tts"
+  },
+  {
     "date": "2026-12-31",
     "short_date": "12.31(Thu)",
     "rel_path": "en/posts/2026-12-31.html",
@@ -425,10 +441,6 @@
       "Hanwha Aerospace expands K9 export and precision tech"
     ],
     "article_count": 20,
-    "event_count": 1,
-    "audio_rel_path": "en/audio/2026-12-01.mp3",
-    "audio_duration_sec": 142.73,
-    "audio_bytes": 856368,
-    "audio_engine": "edge_tts"
+    "event_count": 1
   }
 ]
