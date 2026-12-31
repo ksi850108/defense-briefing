@@ -1,0 +1,530 @@
+[
+  {
+    "date": "2026-12-31",
+    "short_date": "12.31(목)",
+    "rel_path": "posts/2026-12-31.html",
+    "headlines": [
+      "한화에어로스페이스, 국산 대전차 유도미사일 '천검' 첫 출하 및 2028년까지 군에 공급",
+      "현대로템, 해병대용 K2 전차 양산 계약 체결, 2030년까지 3729억원 규모 공급",
+      "미국, 중국의 군비 확장에 1.45조 달러 방위 예산 확대"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "audio/2026-12-31.mp3",
+    "audio_duration_sec": 113.19,
+    "audio_bytes": 906092,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-30",
+    "short_date": "12.30(수)",
+    "rel_path": "posts/2026-12-30.html",
+    "headlines": [
+      "현대로템, 해병대용 K2 전차 양산 계약 체결",
+      "미 공군, 무인기 통제소 시험을 통해 지상 통제 역량 확보",
+      "한화시스템, 자율전투 AI 개발 착수"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-30.mp3",
+    "audio_duration_sec": 123.75,
+    "audio_bytes": 990572,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-29",
+    "short_date": "12.29(화)",
+    "rel_path": "posts/2026-12-29.html",
+    "headlines": [
+      "현대로템, 해병대에 3729억 원 규모 K2 전차 공급 계약 체결",
+      "튀르키예, 무인전투기 '아킨지'에 순항미사일 성공 발사",
+      "한국항공우주, KF-21 양산 본격화로 방산주 성장 기대"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "audio/2026-12-29.mp3",
+    "audio_duration_sec": 99.31,
+    "audio_bytes": 595872,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-28",
+    "short_date": "12.28(월)",
+    "rel_path": "posts/2026-12-28.html",
+    "headlines": [
+      "한국, KF-21 전투기 지휘비행 실시하며 전력화 가속",
+      "일본, NATO와 공동 무기 구매 협약 논의 중",
+      "한화에어로스페이스, 천호 3차 양산 8,612억 원 규모 계약 체결"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-28.mp3",
+    "audio_duration_sec": 95.64,
+    "audio_bytes": 573840,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-25",
+    "short_date": "12.25(금)",
+    "rel_path": "posts/2026-12-25.html",
+    "headlines": [
+      "KAI, 내년 동남아·중동에서 KF-21 및 FA-50 수출 강화",
+      "한화에어로스페이스, 30㎜ 대공포 '천호' 3차 양산 계약 체결",
+      "미국, 군사용 3D 프린터 구매 제한 조치 발표"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "audio/2026-12-25.mp3",
+    "audio_duration_sec": 133.1,
+    "audio_bytes": 1065452,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-24",
+    "short_date": "12.24(목)",
+    "rel_path": "posts/2026-12-24.html",
+    "headlines": [
+      "한화시스템, 1653억 규모 레이저대공무기 Block-I 추가물량 양산 계약 체결",
+      "K2 전차 4차 양산분, 완전 국산 파워팩 장착으로 경쟁력 상승",
+      "한화에어로스페이스, 신형 전투차량 7종 공개로 지상 전력 확장"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "audio/2026-12-24.mp3",
+    "audio_duration_sec": 139.34,
+    "audio_bytes": 1115372,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-23",
+    "short_date": "12.23(수)",
+    "rel_path": "posts/2026-12-23.html",
+    "headlines": [
+      "HD현대중공업, 탄도미사일 요격 가능한 정약용함 해군에 조기 인도",
+      "한화에어로스페이스, 8,612억 원 규모 3차 천호 대공포 양산 계약 체결",
+      "KAI, FA-50과 AAP-150 무인기 복합비행시험 성공, AI 기반 자율비행 검증"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-23.mp3",
+    "audio_duration_sec": 99.62,
+    "audio_bytes": 797612,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-22",
+    "short_date": "12.22(화)",
+    "rel_path": "posts/2026-12-22.html",
+    "headlines": [
+      "한화에어로스페이스, 방위사업청과 8612억원 규모 대공포 '천호' 3차 양산계약 체결",
+      "KAI, FA-50과 AAP-150 무인기 복합비행시험 성공",
+      "한화에어로스페이스, 5000억원 규모 회사채 발행 계획 발표"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-22.mp3",
+    "audio_duration_sec": 138.02,
+    "audio_bytes": 1104812,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-21",
+    "short_date": "12.21(월)",
+    "rel_path": "posts/2026-12-21.html",
+    "headlines": [
+      "한국과 페루, 방산 협력 청사진 발표했지만 대형 계약은 아직 못 체결",
+      "KAI, 저비용 요격무기 개발로 전장의 '가성비' 시대 대응",
+      "KAI, 장거리 저가 소모성 무인기 KAI-LUCAS 개발 완료"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-21.mp3",
+    "audio_duration_sec": 112.82,
+    "audio_bytes": 903212,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-18",
+    "short_date": "12.18(금)",
+    "rel_path": "posts/2026-12-18.html",
+    "headlines": [
+      "한국과 페루, 잠수함 공동건조 및 K2 전차·FA-50 협력 확대",
+      "KF-21 개발비 6.7조원 최종 확정, 원가정산 완료",
+      "KAI, 장거리 저가 소모성 무인기 KAI-LUCAS 개발 착수"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-18.mp3",
+    "audio_duration_sec": 116.14,
+    "audio_bytes": 929708,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-17",
+    "short_date": "12.17(목)",
+    "rel_path": "posts/2026-12-17.html",
+    "headlines": [
+      "방위사업청, K-탄약의 NATO 호환성 확보를 위한 민관 협의체 'Team-ACE' 회의 개최",
+      "한화에어로스페이스, 폴란드에 K9PL 자주포 조기 반입으로 수출 확대",
+      "LIG D&A, 방사청과 2559억원 규모의 장거리 레이더 양산 계약 체결"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-17.mp3",
+    "audio_duration_sec": 166.4,
+    "audio_bytes": 1331756,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-16",
+    "short_date": "12.16(수)",
+    "rel_path": "posts/2026-12-16.html",
+    "headlines": [
+      "한국 방산기업, 베트남 방산박람회서 K2 전차·레이더 등 전시",
+      "KAI, 헬기 탑재 대드론 레이더 시험에 나선다",
+      "한화에어로스페이스, 유럽 시장 확대를 위한 협력 체계 구축"
+    ],
+    "article_count": 36,
+    "event_count": 4,
+    "audio_rel_path": "audio/2026-12-16.mp3",
+    "audio_duration_sec": 110.31,
+    "audio_bytes": 883052,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-15",
+    "short_date": "12.15(화)",
+    "rel_path": "posts/2026-12-15.html",
+    "headlines": [
+      "한국 방산업체, 드론 대응을 위한 HPM 및 레이저 기술 협력 확대",
+      "한국 방산, 유럽·중동에 주요 무기 수출 성과로 글로벌 시장 진입",
+      "한화오션, 고선가 상선과 KDDX 수주로 실적 개선, MRO 확대"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-15.mp3",
+    "audio_duration_sec": 136.25,
+    "audio_bytes": 1090604,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-14",
+    "short_date": "12.14(월)",
+    "rel_path": "posts/2026-12-14.html",
+    "headlines": [
+      "한국 K-DEX 2026에서 말레이시아 군 고위 인사가 K2 전차와 천무 다연장로켓 관심",
+      "K-DEX 2026에서 K방산 기업들이 AI·무인체계 중심으로 글로벌 시장 확대 전략 발표",
+      "현대로템, 무인포탑전차 K-2NT 개발 중이며 K-3 전차 기술 개발 계획 발표"
+    ],
+    "article_count": 36,
+    "event_count": 4,
+    "audio_rel_path": "audio/2026-12-14.mp3",
+    "audio_duration_sec": 117.48,
+    "audio_bytes": 940460,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-13",
+    "short_date": "12.13(일)",
+    "rel_path": "posts/2026-12-13.html",
+    "headlines": [
+      "한국 방산 4사, 2026년 1~10월 수주액 6조 5000억 원에 그쳐, 중국과의 경쟁 심화",
+      "현대로템, K2 전차 개량형에 30mm RCWS와 KAPS 능동방호체계 탑재",
+      "필리핀, KAI FA-50PH 블록70 2대 추가 도입, AESA 레이더와 공중급유 장착"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-13.mp3",
+    "audio_duration_sec": 106.41,
+    "audio_bytes": 851756,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-12",
+    "short_date": "12.12(토)",
+    "rel_path": "posts/2026-12-12.html",
+    "headlines": [
+      "한화에어로스페이스, 노르웨이와 K9 포탑 시뮬레이터 727억원 수출 계약 체결",
+      "현대로템, K-DEX 2026에서 무인차량·로봇 등 미래 지상전 체계 공개",
+      "한국항공우주산업, 육군용 다목적 공격헬기 'KAH' 첫 공개"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-12.mp3",
+    "audio_duration_sec": 125.17,
+    "audio_bytes": 1001900,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-11",
+    "short_date": "12.11(금)",
+    "rel_path": "posts/2026-12-11.html",
+    "headlines": [
+      "한화에어로스페이스, 노르웨이와 727억원 규모 K9 포탑 시뮬레이터 공급 계약 체결",
+      "KAI, 드론 위협 대응을 위한 ‘미르온’ 전투실험 추진",
+      "한화에어로스페이스, K-DEX 2026에서 신형 무기체계 7종 공개"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-11.mp3",
+    "audio_duration_sec": 139.88,
+    "audio_bytes": 1119596,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-10",
+    "short_date": "12.10(목)",
+    "rel_path": "posts/2026-12-10.html",
+    "headlines": [
+      "K-DEX 2026에서 드론과 대드론 기술이 전시장을 주도하며 방산 산업의 미래 전략이 드러났다.",
+      "한화에어로스페이스와 프랑스 방산 기업이 협력해 '천무'를 중심으로 글로벌 시장 확대에 나섰다.",
+      "한국과 쿠웨이트가 방산 협력 양해각서를 체결하며 중동 시장 진출 기회를 확대했다."
+    ],
+    "article_count": 36,
+    "event_count": 4,
+    "audio_rel_path": "audio/2026-12-10.mp3",
+    "audio_duration_sec": 120.05,
+    "audio_bytes": 961004,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-09",
+    "short_date": "12.09(수)",
+    "rel_path": "posts/2026-12-09.html",
+    "headlines": [
+      "K-DEX 2026에서 현대로템, 수출형 K2 전차와 궤도형 무인로봇 등 차세대 지상무기체계 공개",
+      "한화에어로스페이스, 프랑스와 '천무'와 '썬다트' 연계해 유럽 및 글로벌 장거리 정밀타격 시장 공략",
+      "국방부, 폴란드와 상호군수지원 MOU 체결…방산 협력 고도화"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-09.mp3",
+    "audio_duration_sec": 133.56,
+    "audio_bytes": 1069100,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-08",
+    "short_date": "12.08(화)",
+    "rel_path": "posts/2026-12-08.html",
+    "headlines": [
+      "한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…남미 해양방산 시장 공략",
+      "한화, K-DEX 2026에서 우주·AI 기반 ‘초연결 통합 방산 솔루션’ 공개",
+      "한화에어로스페이스, 폴란드에 K9PL 자주포 146문 추가 공급 계획"
+    ],
+    "article_count": 36,
+    "event_count": 7,
+    "audio_rel_path": "audio/2026-12-08.mp3",
+    "audio_duration_sec": 135.34,
+    "audio_bytes": 1083308,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-07",
+    "short_date": "12.07(월)",
+    "rel_path": "posts/2026-12-07.html",
+    "headlines": [
+      "K-DEX 2026, 역대 최대 규모로 개최…45개국 대표단 참석",
+      "한화시스템, SAR 군집 위성 개발 사업 수주…3350억원 규모",
+      "미국, 450억 달러 추가 군비 예산 요청…유럽 및 우크라이나 지원 확대"
+    ],
+    "article_count": 36,
+    "event_count": 7,
+    "audio_rel_path": "audio/2026-12-07.mp3",
+    "audio_duration_sec": 129.39,
+    "audio_bytes": 1035692,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-06",
+    "short_date": "12.06(일)",
+    "rel_path": "posts/2026-12-06.html",
+    "headlines": [
+      "K-방산 수주 급감으로 시총 100조원 감소",
+      "중국, 우주에서 지상 미사일 요격 시험 성공 시도",
+      "K-DEX 2026, 역대 최대 규모로 45개국 대표단 참석"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "audio/2026-12-06.mp3",
+    "audio_duration_sec": 137.2,
+    "audio_bytes": 1098284,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-05",
+    "short_date": "12.05(토)",
+    "rel_path": "posts/2026-12-05.html",
+    "headlines": [
+      "폴란드, 한국산 K2 전차와 K9 자주포를 칼리닌그라드 인접지역에 배치하며 NATO 지원 없이 즉각 군사 개입 방침 발표",
+      "한화오션, 칠레 해군에 잠수함·호위함 통합패키지 제안하며 현지 건조 및 기술이전 협력 방안 제시",
+      "한화에어로스페이스, 노르웨이 남모와 포병 시험 인프라 고도화 협력 계약 체결, K9·천무 수출 이후 기술 협력 확대"
+    ],
+    "article_count": 20,
+    "event_count": 1,
+    "audio_rel_path": "audio/2026-12-05.mp3",
+    "audio_duration_sec": 122.48,
+    "audio_bytes": 980396,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-04",
+    "short_date": "12.04(금)",
+    "rel_path": "posts/2026-12-04.html",
+    "headlines": [
+      "한화에어로스페이스, 2027년 지상방산 매출 20.8% 증가 전망",
+      "한국 FA-50 경공격기, 2026년 세계 최고 경공격기 10종 중 2위 차지",
+      "K-DEX 2026, 역대 최대 규모로 개최…568개 방산기업 참여"
+    ],
+    "article_count": 20,
+    "event_count": 3,
+    "audio_rel_path": "audio/2026-12-04.mp3",
+    "audio_duration_sec": 79.11,
+    "audio_bytes": 633452,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-03",
+    "short_date": "12.03(목)",
+    "rel_path": "posts/2026-12-03.html",
+    "headlines": [
+      "한화에어로스페이스, 2027년 지상방산 매출 20.8% 증가 전망",
+      "한화오션, 칠레 엑스포나발 2026에서 수출용 잠수함·호위함 공개",
+      "UAE, 천궁-II 미사일을 포함한 다층 방공망 운영 중"
+    ],
+    "article_count": 20,
+    "event_count": 3,
+    "audio_rel_path": "audio/2026-12-03.mp3",
+    "audio_duration_sec": 108.47,
+    "audio_bytes": 868268,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-02",
+    "short_date": "12.02(수)",
+    "rel_path": "posts/2026-12-02.html",
+    "headlines": [
+      "한화에어로스페이스, 2027년 지상방산 매출 20.8% 증가 전망",
+      "UAE, 한국산 천궁-II 미사일 실전 투입하며 방공체계 강화",
+      "K-DEX 2026, 역대 최대 규모로 개최…568개사 참여"
+    ],
+    "article_count": 20,
+    "event_count": 2,
+    "audio_rel_path": "audio/2026-12-02.mp3",
+    "audio_duration_sec": 76.06,
+    "audio_bytes": 609068,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-12-01",
+    "short_date": "12.01(화)",
+    "rel_path": "posts/2026-12-01.html",
+    "headlines": [
+      "한화에어로스페이스, K9 자주포 탄도수정신관 개발 계약 체결",
+      "K-DEX 2026, 역대 최대 규모로 개최",
+      "현대로템, K2 전차 주포 생산 확대"
+    ],
+    "article_count": 20,
+    "event_count": 2,
+    "audio_rel_path": "audio/2026-12-01.mp3",
+    "audio_duration_sec": 121.14,
+    "audio_bytes": 969644,
+    "audio_engine": "qwen3_tts"
+  },
+  {
+    "date": "2026-11-30",
+    "short_date": "11.30(월)",
+    "rel_path": "posts/2026-11-30.html",
+    "headlines": [
+      "현대위아, K9 자주포 부품 생산 사업부를 현대로템에 양도하며 방산 역량 통합에 나선다.",
+      "KAI, 이집트와 FA-50 수출 계약을 통해 수출 수익 구조에 변화를 주목받고 있다.",
+      "K-DEX 2026이 역대 최대 규모로 개최되며, K방산의 글로벌 협력과 수출 기회 확대에 기대를 모으고 있다."
+    ],
+    "article_count": 20,
+    "event_count": 3
+  },
+  {
+    "date": "2026-11-29",
+    "short_date": "11.29(일)",
+    "rel_path": "posts/2026-11-29.html",
+    "headlines": [
+      "한국 방산기업, K-DEX 2026에서 역대 최대 규모로 무기체계 및 첨단 기술 전시",
+      "한화에어로스페이스, K9 자주포 미국형 XM1776 개발 및 수출 확대",
+      "KAI, KF-21 전자전기 개발로 글로벌 방산 시장 주목"
+    ],
+    "article_count": 20,
+    "event_count": 3
+  },
+  {
+    "date": "2026-11-28",
+    "short_date": "11.28(토)",
+    "rel_path": "posts/2026-11-28.html",
+    "headlines": [
+      "한화시스템, NATO 품질인증 획득하며 유럽 수출 경쟁력 강화",
+      "KAI FA-50, 세계 경공격기 순위 2위에 선정",
+      "현대로템, 방산사업 확대를 위한 특수사업부문 인수"
+    ],
+    "article_count": 20,
+    "event_count": 3
+  },
+  {
+    "date": "2026-11-27",
+    "short_date": "11.27(금)",
+    "rel_path": "posts/2026-11-27.html",
+    "headlines": [
+      "한화오션, 특수선 협력사와 '원팀' 결속하며 해양방산 경쟁력 강화",
+      "한화에어로스페이스, 단거리 이착륙 무인기 '모하비 STOL' 성능 달성",
+      "K-DEX 2026, 45개국 대표단 참여하며 역대 최대 규모로 개최"
+    ],
+    "article_count": 20,
+    "event_count": 3
+  },
+  {
+    "date": "2026-11-26",
+    "short_date": "11.26(목)",
+    "rel_path": "posts/2026-11-26.html",
+    "headlines": [
+      "한화에어로스페이스, 자주도하장비 KM3 해외 수출 권한 확보",
+      "KAI, KF-21 전투기와 무인기 연동 기술 개발 성과 발표",
+      "경남TP, 함정 MRO 중소기업 수출 지원 프로그램 본격 추진"
+    ],
+    "article_count": 20,
+    "event_count": 2
+  },
+  {
+    "date": "2026-11-25",
+    "short_date": "11.25(수)",
+    "rel_path": "posts/2026-11-25.html",
+    "headlines": [
+      "경남TP, 함정 MRO 수출 지원 사업에 38억 원 투입",
+      "한화에어로스페이스, 1773억 원 규모의 고성능 항공엔진 개발 사업 선정",
+      "KAI, KF-21EJ 전자전기 세부 설계 공개"
+    ],
+    "article_count": 20,
+    "event_count": 1
+  },
+  {
+    "date": "2026-11-24",
+    "short_date": "11.24(화)",
+    "rel_path": "posts/2026-11-24.html",
+    "headlines": [
+      "HD현대중공업, 미국 해군 함정 MRO 사업 4번째 수주하며 미국 시장 확대",
+      "KAI, 국방품질경영상 대통령 표창 수상하며 품질혁신 성과 인정받음",
+      "경남도, K-방산에 8200억 원 규모의 상생금융 지원으로 함정 부품 국산화 추진"
+    ],
+    "article_count": 20,
+    "event_count": 2
+  },
+  {
+    "date": "2026-11-23",
+    "short_date": "11.23(월)",
+    "rel_path": "posts/2026-11-23.html",
+    "headlines": [
+      "KAI, 경남에 1조5000억원 투자해 우주항공·방산 첨단산업 확대",
+      "한화에어로스페이스, 미국에 첫 레이더 수출 성과 기록",
+      "국방품질경영상, KAI 등 8개 기업 포상…품질 혁신 강조"
+    ],
+    "article_count": 20,
+    "event_count": 2
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "date": "2026-12-31",
+    "short_date": "12.31(Thu)",
+    "rel_path": "en/posts/2026-12-31.html",
+    "headlines": [
+      "Hanwha Aerospace Delivers First Domestic Anti-Tank Guided Missile 'Cheonjeom' and Plans to Supply to Military by 2028",
+      "Hyundai Rotem Signs Production Contract for K2 Main Battle Tanks for Marines, Supplying 372.9 Billion KRW Worth by 2030",
+      "U.S. Expands Defense Budget to 1.45 Trillion Dollars in Response to China's Military Expansion"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "en/audio/2026-12-31.mp3",
+    "audio_duration_sec": 125.23,
+    "audio_bytes": 751392,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-30",
+    "short_date": "12.30(Wed)",
+    "rel_path": "en/posts/2026-12-30.html",
+    "headlines": [
+      "Hyundai Rotem Signs Production Contract for K2 Main Battle Tanks for the Marine Corps",
+      "US Air Force Secures Ground Control Capabilities through UAV Control Center Test",
+      "Hanwha Systems Begins Development of Autonomous Combat AI"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-30.mp3",
+    "audio_duration_sec": 119.3,
+    "audio_bytes": 715824,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-29",
+    "short_date": "12.29(Tue)",
+    "rel_path": "en/posts/2026-12-29.html",
+    "headlines": [
+      "Hyundai Rotem Signs 37.29 Billion Won K2 Main Battle Tank Supply Contract with Marine Corps",
+      "Turkey Successfully Launches Cruise Missile from Unmanned Combat Aircraft 'Akinci'",
+      "Korea Aerospace Industries Begins KF-21 Production, Expecting Growth in Defense Industry"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "en/audio/2026-12-29.mp3",
+    "audio_duration_sec": 127.49,
+    "audio_bytes": 764928,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-28",
+    "short_date": "12.28(Mon)",
+    "rel_path": "en/posts/2026-12-28.html",
+    "headlines": [
+      "Korea Accelerates KF-21 Fighter Operationalization with Command Flight",
+      "Japan Discusses NATO Joint Weapon Procurement Agreement",
+      "Hanwha Aerospace Signs 8.612 Billion Won Contract for Third Batch of Cheongung-III Production"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-28.mp3",
+    "audio_duration_sec": 112.06,
+    "audio_bytes": 672336,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-25",
+    "short_date": "12.25(Fri)",
+    "rel_path": "en/posts/2026-12-25.html",
+    "headlines": [
+      "KAI to Strengthen KF-21 and FA-50 Export to Southeast Asia and Middle East Next Year",
+      "Hanwha Aerospace Signs Third Production Contract for 30mm Anti-Aircraft Gun 'Cheonho'",
+      "U.S. Announces Restrictions on Military 3D Printer Purchases"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "en/audio/2026-12-25.mp3",
+    "audio_duration_sec": 156.31,
+    "audio_bytes": 937872,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-24",
+    "short_date": "12.24(Thu)",
+    "rel_path": "en/posts/2026-12-24.html",
+    "headlines": [
+      "Hanwha Systems Signs 16.53 Billion Won Production Contract for Additional Laser Air Defense Weapon Block-I Units",
+      "K2 Main Battle Tanks 4th Batch Production Features Fully Domestic Power Pack, Enhancing Competitiveness",
+      "Hanwha Aerospace Reveals 7 New Combat Vehicles, Expanding Ground Forces Capabilities"
+    ],
+    "article_count": 36,
+    "event_count": 6,
+    "audio_rel_path": "en/audio/2026-12-24.mp3",
+    "audio_duration_sec": 152.66,
+    "audio_bytes": 915984,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-23",
+    "short_date": "12.23(Wed)",
+    "rel_path": "en/posts/2026-12-23.html",
+    "headlines": [
+      "HD Hyundai Heavy Industries Delivers Daesan Jeongyak Yong-class Ship to Navy Ahead of Schedule",
+      "Hanwha Aerospace Signs 8,612 Billion Won Contract for Third Batch Production of Cheonho Anti-Aircraft Gun",
+      "KAI Successfully Conducts Composite Flight Test of FA-50 and AAP-150 UAV, Verifies AI-Based Autonomous Flight"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-23.mp3",
+    "audio_duration_sec": 114.86,
+    "audio_bytes": 689184,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-22",
+    "short_date": "12.22(Tue)",
+    "rel_path": "en/posts/2026-12-22.html",
+    "headlines": [
+      "Hanwha Aerospace Signs 861.2 Billion Won Third Production Contract for 30mm Wheeled Anti-Aircraft Gun 'Cheonho' with DAPA",
+      "KAI Successfully Conducts Composite Flight Test of FA-50 and AAP-150 UAV",
+      "Hanwha Aerospace Announces Plan to Issue 500 Billion Won Corporate Bonds"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-22.mp3",
+    "audio_duration_sec": 148.06,
+    "audio_bytes": 888336,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-21",
+    "short_date": "12.21(Mon)",
+    "rel_path": "en/posts/2026-12-21.html",
+    "headlines": [
+      "South Korea and Peru announce defense cooperation roadmap, but major contracts remain unsealed",
+      "KAI develops low-cost anti-air weapon to address battlefield 'cost-effectiveness' era",
+      "KAI completes development of long-range, low-cost expendable UAV KAI-LUCAS"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-21.mp3",
+    "audio_duration_sec": 127.25,
+    "audio_bytes": 763488,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-18",
+    "short_date": "12.18(Fri)",
+    "rel_path": "en/posts/2026-12-18.html",
+    "headlines": [
+      "Korea and Peru Expand Submarine Co-Construction and K2 Tank/FA-50 Cooperation",
+      "KF-21 Development Cost Finalized at 67 Trillion KRW, Cost Calculation Completed",
+      "KAI Begins Development of Long-Range Low-Cost Consumable UAV KAI-LUCAS"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-18.mp3",
+    "audio_duration_sec": 118.51,
+    "audio_bytes": 711072,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-17",
+    "short_date": "12.17(Thu)",
+    "rel_path": "en/posts/2026-12-17.html",
+    "headlines": [
+      "Defense Procurement Agency Hosts 'Team-ACE' Meeting to Ensure NATO Compatibility of K-Ammunition",
+      "Hanwha Aerospace Ships K9PL Howitzers to Poland Ahead of Schedule, Expanding Exports",
+      "LIG D&A Signs 255.9 Billion Won Production Contract for Long-Range Radar with DAPA"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-17.mp3",
+    "audio_duration_sec": 175.51,
+    "audio_bytes": 1053072,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-16",
+    "short_date": "12.16(Wed)",
+    "rel_path": "en/posts/2026-12-16.html",
+    "headlines": [
+      "South Korean defense firms to showcase K2 tanks, radar at Vietnam defense expo",
+      "KAI to test anti-drone radar on helicopter",
+      "Hanwha Aerospace to build cooperation framework for expanding European market"
+    ],
+    "article_count": 36,
+    "event_count": 4,
+    "audio_rel_path": "en/audio/2026-12-16.mp3",
+    "audio_duration_sec": 119.14,
+    "audio_bytes": 714816,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-15",
+    "short_date": "12.15(Tue)",
+    "rel_path": "en/posts/2026-12-15.html",
+    "headlines": [
+      "South Korean defense companies expand HPM and laser technology cooperation for drone response",
+      "South Korean defense industry achieves major arms exports to Europe and the Middle East, entering global markets",
+      "Hanwha Ocean improves performance with high-speed container ship and KDDX orders, expands MRO"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-15.mp3",
+    "audio_duration_sec": 149.69,
+    "audio_bytes": 898128,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-14",
+    "short_date": "12.14(Mon)",
+    "rel_path": "en/posts/2026-12-14.html",
+    "headlines": [
+      "Malaysian military officials show interest in K2 main battle tank and Chunmoo multiple rocket launcher at K-DEX 2026",
+      "Korean defense firms announce global market expansion strategies centered on AI and unmanned systems at K-DEX 2026",
+      "Hyundai Rotem developing unmanned turret tank K-2NT and plans to develop K-3 main battle tank technology"
+    ],
+    "article_count": 36,
+    "event_count": 4,
+    "audio_rel_path": "en/audio/2026-12-14.mp3",
+    "audio_duration_sec": 125.47,
+    "audio_bytes": 752832,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-13",
+    "short_date": "12.13(Sun)",
+    "rel_path": "en/posts/2026-12-13.html",
+    "headlines": [
+      "South Korea's 4 Major Defense Companies Secure 6.5 Trillion Won in Orders for 2026 Q1-Q4, Intensifying Competition with China",
+      "Hyundai Rotem Equips K2 Tank Upgrade with 30mm RCWS and KAPS Active Protection System",
+      "Philippines Adds 2 More KAI FA-50PH Block 70s, Featuring AESA Radar and In-Flight Refueling"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-13.mp3",
+    "audio_duration_sec": 122.83,
+    "audio_bytes": 736992,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-12",
+    "short_date": "12.12(Sat)",
+    "rel_path": "en/posts/2026-12-12.html",
+    "headlines": [
+      "Hanwha Aerospace Signs 727 Billion KRW Export Contract with Norway for K9 Gun Simulator",
+      "Hyundai Rotem to Showcase Unmanned Vehicles and Robots at K-DEX 2026 for Future Land Combat Systems",
+      "Korea Aerospace & Defense Industries (KAI) Unveils First Public Display of KAH, a Multi-Purpose Attack Helicopter for the Army"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-12.mp3",
+    "audio_duration_sec": 137.95,
+    "audio_bytes": 827712,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-11",
+    "short_date": "12.11(Fri)",
+    "rel_path": "en/posts/2026-12-11.html",
+    "headlines": [
+      "Hanwha Aerospace Signs 72.7 Billion KRW Contract with Norway for K9 Gun turret Simulator Supply",
+      "KAI to Promote Combat Experiment 'Mirion' for Drone Threat Response",
+      "Hanwha Aerospace to Display 7 New Weapon Systems at K-DEX 2026"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-11.mp3",
+    "audio_duration_sec": 133.03,
+    "audio_bytes": 798192,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-10",
+    "short_date": "12.10(Thu)",
+    "rel_path": "en/posts/2026-12-10.html",
+    "headlines": [
+      "Drones and anti-drone technologies led the exhibition at K-DEX 2026, revealing the future strategy of the defense industry.",
+      "Hanwha Aerospace and a French defense company are collaborating to expand their global market presence, focusing on the 'Chunmoo'.",
+      "South Korea and Kuwait signed a defense cooperation MoU, expanding opportunities to enter the Middle East market."
+    ],
+    "article_count": 36,
+    "event_count": 4,
+    "audio_rel_path": "en/audio/2026-12-10.mp3",
+    "audio_duration_sec": 116.45,
+    "audio_bytes": 698688,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-09",
+    "short_date": "12.09(Wed)",
+    "rel_path": "en/posts/2026-12-09.html",
+    "headlines": [
+      "Hyundai Rotem to showcase next-gen land weapon systems, including export version of K2 tanks and rail-based unmanned robots at K-DEX 2026",
+      "Hanwha Aerospace to expand long-range precision strike market in Europe and globally through cooperation with France on 'Chunmoo' and 'Sundart'",
+      "MOU signed between the Ministry of Defense and Poland to enhance defense cooperation"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-09.mp3",
+    "audio_duration_sec": 143.66,
+    "audio_bytes": 861984,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-08",
+    "short_date": "12.08(Tue)",
+    "rel_path": "en/posts/2026-12-08.html",
+    "headlines": [
+      "Hanwha Ocean Proposes Custom Frigates and Submarines to Chile Navy, Targets South American Maritime Defense Market",
+      "Hanwha to Showcase Space and AI-Based 'Ultra-Connected Integrated Defense Solution' at K-DEX 2026",
+      "Hanwha Aerospace Plans to Supply Additional 146 K9PL Howitzers to Poland"
+    ],
+    "article_count": 36,
+    "event_count": 7,
+    "audio_rel_path": "en/audio/2026-12-08.mp3",
+    "audio_duration_sec": 151.2,
+    "audio_bytes": 907200,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-07",
+    "short_date": "12.07(Mon)",
+    "rel_path": "en/posts/2026-12-07.html",
+    "headlines": [
+      "K-DEX 2026 to be Held at Record Scale with 45 Countries Participating",
+      "Hanwha Systems Wins SAR Satellite Cluster Development Contract Worth 335 Billion KRW",
+      "U.S. Requests Additional 45 Billion USD Military Budget to Expand Support for Europe and Ukraine"
+    ],
+    "article_count": 36,
+    "event_count": 7,
+    "audio_rel_path": "en/audio/2026-12-07.mp3",
+    "audio_duration_sec": 144.19,
+    "audio_bytes": 865152,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-06",
+    "short_date": "12.06(Sun)",
+    "rel_path": "en/posts/2026-12-06.html",
+    "headlines": [
+      "K-Defense Orders Plunge, Market Cap Drops 100 Trillion Won",
+      "China Attempts Successful Test of Anti-Missile System from Space",
+      "K-DEX 2026 to Be Largest Ever with 45 Countries' Delegations Attending"
+    ],
+    "article_count": 36,
+    "event_count": 5,
+    "audio_rel_path": "en/audio/2026-12-06.mp3",
+    "audio_duration_sec": 139.22,
+    "audio_bytes": 835344,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-05",
+    "short_date": "12.05(Sat)",
+    "rel_path": "en/posts/2026-12-05.html",
+    "headlines": [
+      "Poland Deploys South Korean K2 Main Battle Tanks and K9 Howitzers Near Kaliningrad, Announces Immediate Military Intervention Without NATO Support",
+      "Hanwha Ocean Proposes Submarine and Frigate Integrated Package to Chile Navy, Suggests Local Construction and Technology Transfer Cooperation",
+      "Hanwha Aerospace Signs Agreement with Norway's Nammo to Upgrade Artillery Test Infrastructure, Expanding Technical Cooperation After K9 and Chunmoo Exports"
+    ],
+    "article_count": 20,
+    "event_count": 1,
+    "audio_rel_path": "en/audio/2026-12-05.mp3",
+    "audio_duration_sec": 118.3,
+    "audio_bytes": 709776,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-04",
+    "short_date": "12.04(Fri)",
+    "rel_path": "en/posts/2026-12-04.html",
+    "headlines": [
+      "Hanwha Aerospace Forecasts 20.8% Increase in Ground Defense Sales by 2027",
+      "Korean FA-50 Light Attack Aircraft Ranks 2nd Among Top 10 Global Light Attack Aircraft in 2026",
+      "K-DEX 2026 to Be Held at Record Scale with 568 Defense Companies Participating"
+    ],
+    "article_count": 20,
+    "event_count": 3,
+    "audio_rel_path": "en/audio/2026-12-04.mp3",
+    "audio_duration_sec": 89.4,
+    "audio_bytes": 536400,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-03",
+    "short_date": "12.03(Thu)",
+    "rel_path": "en/posts/2026-12-03.html",
+    "headlines": [
+      "Hanwha Aerospace Forecasts 20.8% Increase in Land Defense Sales by 2027",
+      "Hanwha Ocean to Showcase Export Submarine and Frigate at Chile's ExpoNaval 2026",
+      "UAE Operating Multi-Layer Air Defense System Including Chunmoo Missiles"
+    ],
+    "article_count": 20,
+    "event_count": 3,
+    "audio_rel_path": "en/audio/2026-12-03.mp3",
+    "audio_duration_sec": 125.33,
+    "audio_bytes": 751968,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-02",
+    "short_date": "12.02(Wed)",
+    "rel_path": "en/posts/2026-12-02.html",
+    "headlines": [
+      "Hanwha Aerospace Forecasts 20.8% Increase in Ground Defense Sales by 2027",
+      "UAE Deploys South Korean-Made Chunmoo Missiles to Strengthen Air Defense",
+      "K-DEX 2026 to Be Held at Record Scale with 568 Participating Companies"
+    ],
+    "article_count": 20,
+    "event_count": 2,
+    "audio_rel_path": "en/audio/2026-12-02.mp3",
+    "audio_duration_sec": 88.51,
+    "audio_bytes": 531072,
+    "audio_engine": "edge_tts"
+  },
+  {
+    "date": "2026-12-01",
+    "short_date": "12.01(Tue)",
+    "rel_path": "en/posts/2026-12-01.html",
+    "headlines": [
+      "Ukraine adapts defense procurement to combat needs",
+      "Pentagon seeks billions for new munitions storage",
+      "Hanwha Aerospace expands K9 export and precision tech"
+    ],
+    "article_count": 20,
+    "event_count": 1,
+    "audio_rel_path": "en/audio/2026-12-01.mp3",
+    "audio_duration_sec": 142.73,
+    "audio_bytes": 856368,
+    "audio_engine": "edge_tts"
+  }
+]
